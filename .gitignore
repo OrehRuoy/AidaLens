@@ -1,0 +1,37 @@
+# Flutter / Dart
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+build/
+*.iml
+*.ipr
+*.iws
+.idea/
+.vscode/
+
+# Public-repo strict secrets hygiene (NEVER commit Firebase configs, keys, or certs)
+GoogleService-Info.plist
+ios/Runner/GoogleService-Info.plist
+google-services.json
+android/app/google-services.json
+firebase_options.dart
+lib/firebase_options.dart
+.env
+.env.*
+*.p8
+*.p12
+*.mobileprovision
+*.jks
+*.keystore
+key.properties
+android/key.properties
+
+# OS / Scratch
+.DS_Store
+Thumbs.db
+
+# Local visual QA screenshots
+qa-screenshots/
+ui-previews/

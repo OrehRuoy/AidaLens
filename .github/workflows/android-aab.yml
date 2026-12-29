@@ -1,0 +1,68 @@
+name: Android AAB Release
+
+# Standing rule: MANUAL dispatch only (never auto-trigger on push or PR).
+on:
+  workflow_dispatch:
+    inputs:
+      version_code:
+        description: 'Android versionCode (integer, e.g. 1)'
+        required: true
+        default: '1'
+      version_name:
+        description: 'Android versionName (e.g. 1.0.0)'
+        required: true
+        default: '1.0.0'
+
+jobs:
+  build_android_aab:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Java 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: 'temurin'
+          java-version: '17'
+
+      - name: Set up Flutter stable
+        uses: subosito/flutter-action@v2
+        with:
+          channel: 'stable'
+          cache: true
+
+      - name: Inject Firebase google-services.json & Release Keystore from Secrets (if configured)
+        env:
+          GOOGLE_SERVICES_JSON_BASE64: ${{ secrets.GOOGLE_SERVICES_JSON_BASE64 }}
+          ANDROID_KEYSTORE_BASE64: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
+          ANDROID_KEY_PROPERTIES: ${{ secrets.ANDROID_KEY_PROPERTIES }}
+        run: |
+          if [ -n "$GOOGLE_SERVICES_JSON_BASE64" ]; then
+            echo "$GOOGLE_SERVICES_JSON_BASE64" | base64 --decode > android/app/google-services.json
+          fi
+          if [ -n "$ANDROID_KEYSTORE_BASE64" ]; then
+            echo "$ANDROID_KEYSTORE_BASE64" | base64 --decode > android/app/upload-keystore.jks
+          fi
+          if [ -n "$ANDROID_KEY_PROPERTIES" ]; then
+            echo "$ANDROID_KEY_PROPERTIES" > android/key.properties
+          fi
+
+      - name: Install dependencies, analyze & test
+        run: |
+          flutter pub get
+          flutter gen-l10n
+          flutter analyze
+          flutter test
+
+      - name: Build Android App Bundle (AAB)
+        run: |
+          flutter build appbundle --release \
+            --build-name="${{ inputs.version_name }}" \
+            --build-number="${{ inputs.version_code }}"
+
+      - name: Upload AAB Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: app-release-${{ inputs.version_name }}-${{ inputs.version_code }}
+          path: build/app/outputs/bundle/release/app-release.aab

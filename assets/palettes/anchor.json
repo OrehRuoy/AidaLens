@@ -1,0 +1,3554 @@
+[
+  {
+    "code": "1",
+    "name": "Snow White",
+    "hex": "#FDFBFF",
+    "r": 253,
+    "g": 251,
+    "b": 255
+  },
+  {
+    "code": "2",
+    "name": "White",
+    "hex": "#FAFAFA",
+    "r": 250,
+    "g": 250,
+    "b": 250
+  },
+  {
+    "code": "6",
+    "name": "Salmon - VY LT",
+    "hex": "#FBBBA7",
+    "r": 251,
+    "g": 187,
+    "b": 167
+  },
+  {
+    "code": "8",
+    "name": "Salmon - LT",
+    "hex": "#F8A597",
+    "r": 248,
+    "g": 165,
+    "b": 151
+  },
+  {
+    "code": "9",
+    "name": "Salmon - MED LT",
+    "hex": "#F48A7D",
+    "r": 244,
+    "g": 138,
+    "b": 125
+  },
+  {
+    "code": "10",
+    "name": "Salmon - MED",
+    "hex": "#E15A52",
+    "r": 225,
+    "g": 90,
+    "b": 82
+  },
+  {
+    "code": "11",
+    "name": "Salmon - MED DK",
+    "hex": "#E13E29",
+    "r": 225,
+    "g": 62,
+    "b": 41
+  },
+  {
+    "code": "13",
+    "name": "Salmon - DK",
+    "hex": "#B21012",
+    "r": 178,
+    "g": 16,
+    "b": 18
+  },
+  {
+    "code": "19",
+    "name": "Burgundy - MED",
+    "hex": "#A4002B",
+    "r": 164,
+    "g": 0,
+    "b": 43
+  },
+  {
+    "code": "20",
+    "name": "Burgundy - MED DK",
+    "hex": "#790C14",
+    "r": 121,
+    "g": 12,
+    "b": 20
+  },
+  {
+    "code": "22",
+    "name": "Burgundy - VY DK",
+    "hex": "#59091F",
+    "r": 89,
+    "g": 9,
+    "b": 31
+  },
+  {
+    "code": "23",
+    "name": "Baby Pink",
+    "hex": "#FBBEC3",
+    "r": 251,
+    "g": 190,
+    "b": 195
+  },
+  {
+    "code": "24",
+    "name": "Carnation - VY LT",
+    "hex": "#FAA6AB",
+    "r": 250,
+    "g": 166,
+    "b": 171
+  },
+  {
+    "code": "25",
+    "name": "Carnation - LT",
+    "hex": "#F49AA9",
+    "r": 244,
+    "g": 154,
+    "b": 169
+  },
+  {
+    "code": "26",
+    "name": "Carnation - MED LT",
+    "hex": "#F56988",
+    "r": 245,
+    "g": 105,
+    "b": 136
+  },
+  {
+    "code": "27",
+    "name": "Carnation - MED",
+    "hex": "#F76B84",
+    "r": 247,
+    "g": 107,
+    "b": 132
+  },
+  {
+    "code": "28",
+    "name": "Carnation - MED",
+    "hex": "#EF3B58",
+    "r": 239,
+    "g": 59,
+    "b": 88
+  },
+  {
+    "code": "29",
+    "name": "Carnation - DK",
+    "hex": "#CC0A22",
+    "r": 204,
+    "g": 10,
+    "b": 34
+  },
+  {
+    "code": "31",
+    "name": "Blush - LT",
+    "hex": "#F77C8A",
+    "r": 247,
+    "g": 124,
+    "b": 138
+  },
+  {
+    "code": "33",
+    "name": "Blush - MED",
+    "hex": "#F85A65",
+    "r": 248,
+    "g": 90,
+    "b": 101
+  },
+  {
+    "code": "35",
+    "name": "Blush - DK",
+    "hex": "#EA3138",
+    "r": 234,
+    "g": 49,
+    "b": 56
+  },
+  {
+    "code": "36",
+    "name": "Blossom Pink - LT",
+    "hex": "#F5939E",
+    "r": 245,
+    "g": 147,
+    "b": 158
+  },
+  {
+    "code": "38",
+    "name": "Blossom Pink - MED",
+    "hex": "#E13A5F",
+    "r": 225,
+    "g": 58,
+    "b": 95
+  },
+  {
+    "code": "39",
+    "name": "Blossom Pink - DK",
+    "hex": "#B11520",
+    "r": 177,
+    "g": 21,
+    "b": 32
+  },
+  {
+    "code": "40",
+    "name": "Carmine Rose - LT",
+    "hex": "#F15981",
+    "r": 241,
+    "g": 89,
+    "b": 129
+  },
+  {
+    "code": "41",
+    "name": "Carmine Rose - MED LT",
+    "hex": "#DA3B5F",
+    "r": 218,
+    "g": 59,
+    "b": 95
+  },
+  {
+    "code": "42",
+    "name": "Carmine Rose - MED",
+    "hex": "#B40A3E",
+    "r": 180,
+    "g": 10,
+    "b": 62
+  },
+  {
+    "code": "43",
+    "name": "Carmine Rose - MED DK",
+    "hex": "#7D1428",
+    "r": 125,
+    "g": 20,
+    "b": 40
+  },
+  {
+    "code": "44",
+    "name": "Carmine Rose - DK",
+    "hex": "#610021",
+    "r": 97,
+    "g": 0,
+    "b": 33
+  },
+  {
+    "code": "45",
+    "name": "Carmine Rose - VY DK",
+    "hex": "#5F0F14",
+    "r": 95,
+    "g": 15,
+    "b": 20
+  },
+  {
+    "code": "46",
+    "name": "Crimson Red",
+    "hex": "#D3050D",
+    "r": 211,
+    "g": 5,
+    "b": 13
+  },
+  {
+    "code": "47",
+    "name": "Carmine Red",
+    "hex": "#AC0023",
+    "r": 172,
+    "g": 0,
+    "b": 35
+  },
+  {
+    "code": "48",
+    "name": "China Rose - VY LT",
+    "hex": "#F9C4CE",
+    "r": 249,
+    "g": 196,
+    "b": 206
+  },
+  {
+    "code": "49",
+    "name": "China Rose - LT",
+    "hex": "#ECB5BD",
+    "r": 236,
+    "g": 181,
+    "b": 189
+  },
+  {
+    "code": "50",
+    "name": "China Rose - MED",
+    "hex": "#F599AF",
+    "r": 245,
+    "g": 153,
+    "b": 175
+  },
+  {
+    "code": "51",
+    "name": "Nelke Dunkel",
+    "hex": "#FFA4C2",
+    "r": 255,
+    "g": 164,
+    "b": 194
+  },
+  {
+    "code": "52",
+    "name": "China Rose - MED DK",
+    "hex": "#F46293",
+    "r": 244,
+    "g": 98,
+    "b": 147
+  },
+  {
+    "code": "54",
+    "name": "China Rose - DK",
+    "hex": "#E02862",
+    "r": 224,
+    "g": 40,
+    "b": 98
+  },
+  {
+    "code": "55",
+    "name": "Beauty Rose - LT",
+    "hex": "#F279A3",
+    "r": 242,
+    "g": 121,
+    "b": 163
+  },
+  {
+    "code": "57",
+    "name": "Beauty Rose - MED",
+    "hex": "#DA1B5B",
+    "r": 218,
+    "g": 27,
+    "b": 91
+  },
+  {
+    "code": "59",
+    "name": "China Rose",
+    "hex": "#A80646",
+    "r": 168,
+    "g": 6,
+    "b": 70
+  },
+  {
+    "code": "60",
+    "name": "Magenta - LT",
+    "hex": "#E99FBE",
+    "r": 233,
+    "g": 159,
+    "b": 190
+  },
+  {
+    "code": "62",
+    "name": "Magenta - MED",
+    "hex": "#EB5D8A",
+    "r": 235,
+    "g": 93,
+    "b": 138
+  },
+  {
+    "code": "63",
+    "name": "Magenta - DK",
+    "hex": "#E12068",
+    "r": 225,
+    "g": 32,
+    "b": 104
+  },
+  {
+    "code": "65",
+    "name": "Antique Rose - VY DK",
+    "hex": "#980C47",
+    "r": 152,
+    "g": 12,
+    "b": 71
+  },
+  {
+    "code": "66",
+    "name": "Raspberry - LT",
+    "hex": "#E987AD",
+    "r": 233,
+    "g": 135,
+    "b": 173
+  },
+  {
+    "code": "68",
+    "name": "Raspberry - MED LT",
+    "hex": "#C24F77",
+    "r": 194,
+    "g": 79,
+    "b": 119
+  },
+  {
+    "code": "69",
+    "name": "Raspberry - MED",
+    "hex": "#96244B",
+    "r": 150,
+    "g": 36,
+    "b": 75
+  },
+  {
+    "code": "70",
+    "name": "Raspberry - DK",
+    "hex": "#6A0B32",
+    "r": 106,
+    "g": 11,
+    "b": 50
+  },
+  {
+    "code": "72",
+    "name": "Raspberry - VY DK",
+    "hex": "#550925",
+    "r": 85,
+    "g": 9,
+    "b": 37
+  },
+  {
+    "code": "73",
+    "name": "Antique Rose - VY LT",
+    "hex": "#FCC3CC",
+    "r": 252,
+    "g": 195,
+    "b": 204
+  },
+  {
+    "code": "74",
+    "name": "Antique Rose - LT",
+    "hex": "#F49BAF",
+    "r": 244,
+    "g": 155,
+    "b": 175
+  },
+  {
+    "code": "75",
+    "name": "Antique Rose - MED LT",
+    "hex": "#F285A3",
+    "r": 242,
+    "g": 133,
+    "b": 163
+  },
+  {
+    "code": "76",
+    "name": "Antique Rose - MED",
+    "hex": "#D05C77",
+    "r": 208,
+    "g": 92,
+    "b": 119
+  },
+  {
+    "code": "77",
+    "name": "Antique Rose - MED DK",
+    "hex": "#B63063",
+    "r": 182,
+    "g": 48,
+    "b": 99
+  },
+  {
+    "code": "78",
+    "name": "Antique Rose - DK",
+    "hex": "#A81258",
+    "r": 168,
+    "g": 18,
+    "b": 88
+  },
+  {
+    "code": "85",
+    "name": "Orchid - LT",
+    "hex": "#E99FC8",
+    "r": 233,
+    "g": 159,
+    "b": 200
+  },
+  {
+    "code": "86",
+    "name": "Orchid - MED LT",
+    "hex": "#DD78B1",
+    "r": 221,
+    "g": 120,
+    "b": 177
+  },
+  {
+    "code": "87",
+    "name": "Orchid - MED",
+    "hex": "#C73784",
+    "r": 199,
+    "g": 55,
+    "b": 132
+  },
+  {
+    "code": "88",
+    "name": "Orchid - MED DK",
+    "hex": "#AE1164",
+    "r": 174,
+    "g": 17,
+    "b": 100
+  },
+  {
+    "code": "89",
+    "name": "Orchid - DK",
+    "hex": "#AF0D64",
+    "r": 175,
+    "g": 13,
+    "b": 100
+  },
+  {
+    "code": "90",
+    "name": "Plum - LT",
+    "hex": "#D095B3",
+    "r": 208,
+    "g": 149,
+    "b": 179
+  },
+  {
+    "code": "92",
+    "name": "Plum - MED",
+    "hex": "#A14998",
+    "r": 161,
+    "g": 73,
+    "b": 152
+  },
+  {
+    "code": "94",
+    "name": "Plum - DK",
+    "hex": "#83186A",
+    "r": 131,
+    "g": 24,
+    "b": 106
+  },
+  {
+    "code": "95",
+    "name": "Violet - VY LT",
+    "hex": "#D7A7C9",
+    "r": 215,
+    "g": 167,
+    "b": 201
+  },
+  {
+    "code": "96",
+    "name": "Violet - LT",
+    "hex": "#D18EB7",
+    "r": 209,
+    "g": 142,
+    "b": 183
+  },
+  {
+    "code": "97",
+    "name": "Violet - MED LT",
+    "hex": "#B66AA6",
+    "r": 182,
+    "g": 106,
+    "b": 166
+  },
+  {
+    "code": "98",
+    "name": "Violet - MED",
+    "hex": "#9F538C",
+    "r": 159,
+    "g": 83,
+    "b": 140
+  },
+  {
+    "code": "99",
+    "name": "Violet",
+    "hex": "#873876",
+    "r": 135,
+    "g": 56,
+    "b": 118
+  },
+  {
+    "code": "100",
+    "name": "Violet - MED DK",
+    "hex": "#7A2862",
+    "r": 122,
+    "g": 40,
+    "b": 98
+  },
+  {
+    "code": "101",
+    "name": "Violet - DK",
+    "hex": "#5A005C",
+    "r": 90,
+    "g": 0,
+    "b": 92
+  },
+  {
+    "code": "102",
+    "name": "Violet - VY DK",
+    "hex": "#450844",
+    "r": 69,
+    "g": 8,
+    "b": 68
+  },
+  {
+    "code": "103",
+    "name": "Plum - VY LT",
+    "hex": "#E3BAD2",
+    "r": 227,
+    "g": 186,
+    "b": 210
+  },
+  {
+    "code": "108",
+    "name": "Lavender - LT",
+    "hex": "#C29FD0",
+    "r": 194,
+    "g": 159,
+    "b": 208
+  },
+  {
+    "code": "109",
+    "name": "Lavender - MED LT",
+    "hex": "#A57AAF",
+    "r": 165,
+    "g": 122,
+    "b": 175
+  },
+  {
+    "code": "110",
+    "name": "Lavender - MED",
+    "hex": "#7A52A5",
+    "r": 122,
+    "g": 82,
+    "b": 165
+  },
+  {
+    "code": "111",
+    "name": "Lavender - MED DK",
+    "hex": "#5D2E84",
+    "r": 93,
+    "g": 46,
+    "b": 132
+  },
+  {
+    "code": "112",
+    "name": "Lavender - DK",
+    "hex": "#542279",
+    "r": 84,
+    "g": 34,
+    "b": 121
+  },
+  {
+    "code": "117",
+    "name": "Thistle - LT",
+    "hex": "#99A9C9",
+    "r": 153,
+    "g": 169,
+    "b": 201
+  },
+  {
+    "code": "118",
+    "name": "Thistle - MED",
+    "hex": "#7978B6",
+    "r": 121,
+    "g": 120,
+    "b": 182
+  },
+  {
+    "code": "119",
+    "name": "Thistle - MED",
+    "hex": "#503682",
+    "r": 80,
+    "g": 54,
+    "b": 130
+  },
+  {
+    "code": "120",
+    "name": "Blueberry - LT",
+    "hex": "#B3C5DF",
+    "r": 179,
+    "g": 197,
+    "b": 223
+  },
+  {
+    "code": "121",
+    "name": "Blueberry - MED LT",
+    "hex": "#748BB8",
+    "r": 116,
+    "g": 139,
+    "b": 184
+  },
+  {
+    "code": "122",
+    "name": "Blueberry - MED",
+    "hex": "#525F91",
+    "r": 82,
+    "g": 95,
+    "b": 145
+  },
+  {
+    "code": "123",
+    "name": "Blueberry - DK",
+    "hex": "#2C306A",
+    "r": 44,
+    "g": 48,
+    "b": 106
+  },
+  {
+    "code": "127",
+    "name": "Indigo",
+    "hex": "#00003F",
+    "r": 0,
+    "g": 0,
+    "b": 63
+  },
+  {
+    "code": "128",
+    "name": "Blue - LT",
+    "hex": "#C7DEE9",
+    "r": 199,
+    "g": 222,
+    "b": 233
+  },
+  {
+    "code": "129",
+    "name": "Blue",
+    "hex": "#88AACB",
+    "r": 136,
+    "g": 170,
+    "b": 203
+  },
+  {
+    "code": "130",
+    "name": "Blue - MED LT",
+    "hex": "#799CC6",
+    "r": 121,
+    "g": 156,
+    "b": 198
+  },
+  {
+    "code": "131",
+    "name": "Blue - MED",
+    "hex": "#3E5F9D",
+    "r": 62,
+    "g": 95,
+    "b": 157
+  },
+  {
+    "code": "132",
+    "name": "Blue - MED DK",
+    "hex": "#103E85",
+    "r": 16,
+    "g": 62,
+    "b": 133
+  },
+  {
+    "code": "133",
+    "name": "Blue - DK",
+    "hex": "#143374",
+    "r": 20,
+    "g": 51,
+    "b": 116
+  },
+  {
+    "code": "134",
+    "name": "Blue - VY DK",
+    "hex": "#081764",
+    "r": 8,
+    "g": 23,
+    "b": 100
+  },
+  {
+    "code": "136",
+    "name": "Wedgewood - LT",
+    "hex": "#5B82AC",
+    "r": 91,
+    "g": 130,
+    "b": 172
+  },
+  {
+    "code": "137",
+    "name": "Wedgewood - MED",
+    "hex": "#3161A1",
+    "r": 49,
+    "g": 97,
+    "b": 161
+  },
+  {
+    "code": "139",
+    "name": "Wedgewood - DK",
+    "hex": "#0D3C78",
+    "r": 13,
+    "g": 60,
+    "b": 120
+  },
+  {
+    "code": "140",
+    "name": "Copen Blue - LT",
+    "hex": "#7FA5C8",
+    "r": 127,
+    "g": 165,
+    "b": 200
+  },
+  {
+    "code": "142",
+    "name": "Copen Blue - MED",
+    "hex": "#165BA4",
+    "r": 22,
+    "g": 91,
+    "b": 164
+  },
+  {
+    "code": "143",
+    "name": "Copen Blue - DK",
+    "hex": "#0C4386",
+    "r": 12,
+    "g": 67,
+    "b": 134
+  },
+  {
+    "code": "144",
+    "name": "Delft Blue - VY LT",
+    "hex": "#9DBDCF",
+    "r": 157,
+    "g": 189,
+    "b": 207
+  },
+  {
+    "code": "145",
+    "name": "Delft Blue - LT",
+    "hex": "#7191BC",
+    "r": 113,
+    "g": 145,
+    "b": 188
+  },
+  {
+    "code": "146",
+    "name": "Delft Blue",
+    "hex": "#3870A9",
+    "r": 56,
+    "g": 112,
+    "b": 169
+  },
+  {
+    "code": "147",
+    "name": "Delft Blue - MED LT",
+    "hex": "#074D8E",
+    "r": 7,
+    "g": 77,
+    "b": 142
+  },
+  {
+    "code": "148",
+    "name": "Delft Blue - MED",
+    "hex": "#082D63",
+    "r": 8,
+    "g": 45,
+    "b": 99
+  },
+  {
+    "code": "149",
+    "name": "Delft Blue - MED DK",
+    "hex": "#092056",
+    "r": 9,
+    "g": 32,
+    "b": 86
+  },
+  {
+    "code": "150",
+    "name": "Delft Blue - DK",
+    "hex": "#152247",
+    "r": 21,
+    "g": 34,
+    "b": 71
+  },
+  {
+    "code": "152",
+    "name": "Delft Blue - VY DK",
+    "hex": "#0F1232",
+    "r": 15,
+    "g": 18,
+    "b": 50
+  },
+  {
+    "code": "158",
+    "name": "Sapphire - VY LT",
+    "hex": "#CEE9E9",
+    "r": 206,
+    "g": 233,
+    "b": 233
+  },
+  {
+    "code": "159",
+    "name": "Sapphire - LT",
+    "hex": "#AACAE2",
+    "r": 170,
+    "g": 202,
+    "b": 226
+  },
+  {
+    "code": "160",
+    "name": "Sapphire - MED LT",
+    "hex": "#9ECDDD",
+    "r": 158,
+    "g": 205,
+    "b": 221
+  },
+  {
+    "code": "161",
+    "name": "Sapphire - MED",
+    "hex": "#4389A8",
+    "r": 67,
+    "g": 137,
+    "b": 168
+  },
+  {
+    "code": "162",
+    "name": "Sapphire - MED DK",
+    "hex": "#0B658C",
+    "r": 11,
+    "g": 101,
+    "b": 140
+  },
+  {
+    "code": "164",
+    "name": "Sapphire - DK",
+    "hex": "#094264",
+    "r": 9,
+    "g": 66,
+    "b": 100
+  },
+  {
+    "code": "167",
+    "name": "Surf Blue - VY LT",
+    "hex": "#8ECCD3",
+    "r": 142,
+    "g": 204,
+    "b": 211
+  },
+  {
+    "code": "168",
+    "name": "Surf Blue - LT",
+    "hex": "#599EA9",
+    "r": 89,
+    "g": 158,
+    "b": 169
+  },
+  {
+    "code": "169",
+    "name": "Surf Blue - MED",
+    "hex": "#15718B",
+    "r": 21,
+    "g": 113,
+    "b": 139
+  },
+  {
+    "code": "170",
+    "name": "Surf Blue - DK",
+    "hex": "#00556C",
+    "r": 0,
+    "g": 85,
+    "b": 108
+  },
+  {
+    "code": "175",
+    "name": "Ocean Blue - LT",
+    "hex": "#7B9DC1",
+    "r": 123,
+    "g": 157,
+    "b": 193
+  },
+  {
+    "code": "176",
+    "name": "Ocean Blue",
+    "hex": "#647DA6",
+    "r": 100,
+    "g": 125,
+    "b": 166
+  },
+  {
+    "code": "177",
+    "name": "Ocean Blue - MED",
+    "hex": "#475299",
+    "r": 71,
+    "g": 82,
+    "b": 153
+  },
+  {
+    "code": "178",
+    "name": "Ocean Blue - DK",
+    "hex": "#2F2B67",
+    "r": 47,
+    "g": 43,
+    "b": 103
+  },
+  {
+    "code": "185",
+    "name": "Sea Green - LT",
+    "hex": "#81D6C4",
+    "r": 129,
+    "g": 214,
+    "b": 196
+  },
+  {
+    "code": "186",
+    "name": "Sea Green - MED LT",
+    "hex": "#52BFAC",
+    "r": 82,
+    "g": 191,
+    "b": 172
+  },
+  {
+    "code": "187",
+    "name": "Sea Green - MED",
+    "hex": "#2BA899",
+    "r": 43,
+    "g": 168,
+    "b": 153
+  },
+  {
+    "code": "188",
+    "name": "Sea Green - MED DK",
+    "hex": "#078B81",
+    "r": 7,
+    "g": 139,
+    "b": 129
+  },
+  {
+    "code": "189",
+    "name": "Sea Green - DK",
+    "hex": "#0E7D71",
+    "r": 14,
+    "g": 125,
+    "b": 113
+  },
+  {
+    "code": "203",
+    "name": "Mint Green - LT",
+    "hex": "#7CC08C",
+    "r": 124,
+    "g": 192,
+    "b": 140
+  },
+  {
+    "code": "204",
+    "name": "Mint Green - MED",
+    "hex": "#64BB87",
+    "r": 100,
+    "g": 187,
+    "b": 135
+  },
+  {
+    "code": "205",
+    "name": "Mint Green - DK",
+    "hex": "#349568",
+    "r": 52,
+    "g": 149,
+    "b": 104
+  },
+  {
+    "code": "206",
+    "name": "Spruce - LT",
+    "hex": "#A6CEA4",
+    "r": 166,
+    "g": 206,
+    "b": 164
+  },
+  {
+    "code": "208",
+    "name": "Spruce - MED LT",
+    "hex": "#63AE80",
+    "r": 99,
+    "g": 174,
+    "b": 128
+  },
+  {
+    "code": "209",
+    "name": "Spruce",
+    "hex": "#49A170",
+    "r": 73,
+    "g": 161,
+    "b": 112
+  },
+  {
+    "code": "210",
+    "name": "Spruce - MED",
+    "hex": "#287548",
+    "r": 40,
+    "g": 117,
+    "b": 72
+  },
+  {
+    "code": "211",
+    "name": "Spruce - MED DK",
+    "hex": "#0B6033",
+    "r": 11,
+    "g": 96,
+    "b": 51
+  },
+  {
+    "code": "212",
+    "name": "Spruce - DK",
+    "hex": "#145236",
+    "r": 20,
+    "g": 82,
+    "b": 54
+  },
+  {
+    "code": "213",
+    "name": "Juniper - VY LT",
+    "hex": "#BACCAB",
+    "r": 186,
+    "g": 204,
+    "b": 171
+  },
+  {
+    "code": "214",
+    "name": "Juniper - LT",
+    "hex": "#99B786",
+    "r": 153,
+    "g": 183,
+    "b": 134
+  },
+  {
+    "code": "215",
+    "name": "Juniper - MED LT",
+    "hex": "#6A8E64",
+    "r": 106,
+    "g": 142,
+    "b": 100
+  },
+  {
+    "code": "216",
+    "name": "Juniper - MED",
+    "hex": "#517C60",
+    "r": 81,
+    "g": 124,
+    "b": 96
+  },
+  {
+    "code": "217",
+    "name": "Juniper - MED DK",
+    "hex": "#346544",
+    "r": 52,
+    "g": 101,
+    "b": 68
+  },
+  {
+    "code": "218",
+    "name": "Juniper - DK",
+    "hex": "#154725",
+    "r": 21,
+    "g": 71,
+    "b": 37
+  },
+  {
+    "code": "225",
+    "name": "Emerald - LT",
+    "hex": "#64B55D",
+    "r": 100,
+    "g": 181,
+    "b": 93
+  },
+  {
+    "code": "226",
+    "name": "Emerald - MED LT",
+    "hex": "#419937",
+    "r": 65,
+    "g": 153,
+    "b": 55
+  },
+  {
+    "code": "227",
+    "name": "Emerald - MED",
+    "hex": "#1C8532",
+    "r": 28,
+    "g": 133,
+    "b": 50
+  },
+  {
+    "code": "228",
+    "name": "Emerald - MED DK",
+    "hex": "#0A762F",
+    "r": 10,
+    "g": 118,
+    "b": 47
+  },
+  {
+    "code": "229",
+    "name": "Emerald - DK",
+    "hex": "#076F2F",
+    "r": 7,
+    "g": 111,
+    "b": 47
+  },
+  {
+    "code": "230",
+    "name": "Mint Green - VY DK",
+    "hex": "#02774E",
+    "r": 2,
+    "g": 119,
+    "b": 78
+  },
+  {
+    "code": "231",
+    "name": "Rose Gray - LT",
+    "hex": "#C0B0AA",
+    "r": 192,
+    "g": 176,
+    "b": 170
+  },
+  {
+    "code": "232",
+    "name": "Rose Gray - MED",
+    "hex": "#A99793",
+    "r": 169,
+    "g": 151,
+    "b": 147
+  },
+  {
+    "code": "233",
+    "name": "Rose Gray",
+    "hex": "#826E6D",
+    "r": 130,
+    "g": 110,
+    "b": 109
+  },
+  {
+    "code": "234",
+    "name": "Charcoal Gray - LT",
+    "hex": "#CDD0CD",
+    "r": 205,
+    "g": 208,
+    "b": 205
+  },
+  {
+    "code": "235",
+    "name": "Charcoal Gray - MED",
+    "hex": "#6F7177",
+    "r": 111,
+    "g": 113,
+    "b": 119
+  },
+  {
+    "code": "236",
+    "name": "Charcoal Gray - DK",
+    "hex": "#353237",
+    "r": 53,
+    "g": 50,
+    "b": 55
+  },
+  {
+    "code": "238",
+    "name": "Spring Green - MED",
+    "hex": "#60AD36",
+    "r": 96,
+    "g": 173,
+    "b": 54
+  },
+  {
+    "code": "239",
+    "name": "Spring Green - DK",
+    "hex": "#439C17",
+    "r": 67,
+    "g": 156,
+    "b": 23
+  },
+  {
+    "code": "240",
+    "name": "Grass Green - LT",
+    "hex": "#9FCD88",
+    "r": 159,
+    "g": 205,
+    "b": 136
+  },
+  {
+    "code": "241",
+    "name": "Grass Green",
+    "hex": "#87C677",
+    "r": 135,
+    "g": 198,
+    "b": 119
+  },
+  {
+    "code": "242",
+    "name": "Grass Green - MED LT",
+    "hex": "#73A85E",
+    "r": 115,
+    "g": 168,
+    "b": 94
+  },
+  {
+    "code": "243",
+    "name": "Grass Green - MED",
+    "hex": "#58924A",
+    "r": 88,
+    "g": 146,
+    "b": 74
+  },
+  {
+    "code": "244",
+    "name": "Grass Green - MED DK",
+    "hex": "#377739",
+    "r": 55,
+    "g": 119,
+    "b": 57
+  },
+  {
+    "code": "245",
+    "name": "Grass Green - DK",
+    "hex": "#156817",
+    "r": 21,
+    "g": 104,
+    "b": 23
+  },
+  {
+    "code": "246",
+    "name": "Grass Green - VY DK",
+    "hex": "#144C19",
+    "r": 20,
+    "g": 76,
+    "b": 25
+  },
+  {
+    "code": "253",
+    "name": "Parrot Green - VY LT",
+    "hex": "#CFE080",
+    "r": 207,
+    "g": 224,
+    "b": 128
+  },
+  {
+    "code": "254",
+    "name": "Parrot Green - LT",
+    "hex": "#C7DD63",
+    "r": 199,
+    "g": 221,
+    "b": 99
+  },
+  {
+    "code": "255",
+    "name": "Parrot Green - MED LT",
+    "hex": "#8BAF22",
+    "r": 139,
+    "g": 175,
+    "b": 34
+  },
+  {
+    "code": "256",
+    "name": "Parrot Green - MED",
+    "hex": "#5C9619",
+    "r": 92,
+    "g": 150,
+    "b": 25
+  },
+  {
+    "code": "257",
+    "name": "Parrot Green - MED DK",
+    "hex": "#478719",
+    "r": 71,
+    "g": 135,
+    "b": 25
+  },
+  {
+    "code": "258",
+    "name": "Parrot Green - DK",
+    "hex": "#357316",
+    "r": 53,
+    "g": 115,
+    "b": 22
+  },
+  {
+    "code": "259",
+    "name": "Loden Green - VY LT",
+    "hex": "#DEE9A5",
+    "r": 222,
+    "g": 233,
+    "b": 165
+  },
+  {
+    "code": "260",
+    "name": "Loden Green - LT",
+    "hex": "#9FB476",
+    "r": 159,
+    "g": 180,
+    "b": 118
+  },
+  {
+    "code": "261",
+    "name": "Loden Green - MED LT",
+    "hex": "#889F72",
+    "r": 136,
+    "g": 159,
+    "b": 114
+  },
+  {
+    "code": "262",
+    "name": "Loden Green - MED",
+    "hex": "#466633",
+    "r": 70,
+    "g": 102,
+    "b": 51
+  },
+  {
+    "code": "263",
+    "name": "Loden Green - DK",
+    "hex": "#2B451E",
+    "r": 43,
+    "g": 69,
+    "b": 30
+  },
+  {
+    "code": "264",
+    "name": "Avocado - VY LT",
+    "hex": "#B5C382",
+    "r": 181,
+    "g": 195,
+    "b": 130
+  },
+  {
+    "code": "265",
+    "name": "Avocado - LT",
+    "hex": "#98B45A",
+    "r": 152,
+    "g": 180,
+    "b": 90
+  },
+  {
+    "code": "266",
+    "name": "Avocado - MED LT",
+    "hex": "#708B3A",
+    "r": 112,
+    "g": 139,
+    "b": 58
+  },
+  {
+    "code": "267",
+    "name": "Avocado - MED",
+    "hex": "#556F1F",
+    "r": 85,
+    "g": 111,
+    "b": 31
+  },
+  {
+    "code": "268",
+    "name": "Avocado - MED DK",
+    "hex": "#3A5818",
+    "r": 58,
+    "g": 88,
+    "b": 24
+  },
+  {
+    "code": "269",
+    "name": "Avocado - DK",
+    "hex": "#37461E",
+    "r": 55,
+    "g": 70,
+    "b": 30
+  },
+  {
+    "code": "271",
+    "name": "Soft Carnation",
+    "hex": "#FDE2DD",
+    "r": 253,
+    "g": 226,
+    "b": 221
+  },
+  {
+    "code": "273",
+    "name": "Stone Gray - DK",
+    "hex": "#554D3A",
+    "r": 85,
+    "g": 77,
+    "b": 58
+  },
+  {
+    "code": "274",
+    "name": "Blue Mist - LT",
+    "hex": "#C7D1CA",
+    "r": 199,
+    "g": 209,
+    "b": 202
+  },
+  {
+    "code": "275",
+    "name": "Citrus - LT",
+    "hex": "#FBF1CE",
+    "r": 251,
+    "g": 241,
+    "b": 206
+  },
+  {
+    "code": "276",
+    "name": "Pearl",
+    "hex": "#EFD9BB",
+    "r": 239,
+    "g": 217,
+    "b": 187
+  },
+  {
+    "code": "277",
+    "name": "Desert - VY DK",
+    "hex": "#7C5815",
+    "r": 124,
+    "g": 88,
+    "b": 21
+  },
+  {
+    "code": "278",
+    "name": "Olive Green - LT",
+    "hex": "#CFCB67",
+    "r": 207,
+    "g": 203,
+    "b": 103
+  },
+  {
+    "code": "279",
+    "name": "Olive Green - MED LT",
+    "hex": "#BFAF4B",
+    "r": 191,
+    "g": 175,
+    "b": 75
+  },
+  {
+    "code": "280",
+    "name": "Olive Green - MED",
+    "hex": "#9B8E3E",
+    "r": 155,
+    "g": 142,
+    "b": 62
+  },
+  {
+    "code": "281",
+    "name": "Olive Green - DK",
+    "hex": "#75672C",
+    "r": 117,
+    "g": 103,
+    "b": 44
+  },
+  {
+    "code": "288",
+    "name": "Canary Yellow - LT",
+    "hex": "#FBEB69",
+    "r": 251,
+    "g": 235,
+    "b": 105
+  },
+  {
+    "code": "289",
+    "name": "Canary Yellow - MED",
+    "hex": "#FBE950",
+    "r": 251,
+    "g": 233,
+    "b": 80
+  },
+  {
+    "code": "290",
+    "name": "Canary Yellow - MED",
+    "hex": "#FDD610",
+    "r": 253,
+    "g": 214,
+    "b": 16
+  },
+  {
+    "code": "291",
+    "name": "Canary Yellow - DK",
+    "hex": "#FCCD0D",
+    "r": 252,
+    "g": 205,
+    "b": 13
+  },
+  {
+    "code": "292",
+    "name": "Jonquil - VY LT",
+    "hex": "#FCECA0",
+    "r": 252,
+    "g": 236,
+    "b": 160
+  },
+  {
+    "code": "293",
+    "name": "Jonquil - LT",
+    "hex": "#FCE378",
+    "r": 252,
+    "g": 227,
+    "b": 120
+  },
+  {
+    "code": "295",
+    "name": "Jonquil - MED LT",
+    "hex": "#FDD951",
+    "r": 253,
+    "g": 217,
+    "b": 81
+  },
+  {
+    "code": "297",
+    "name": "Jonquil - MED",
+    "hex": "#FCD01D",
+    "r": 252,
+    "g": 208,
+    "b": 29
+  },
+  {
+    "code": "298",
+    "name": "Jonquil - DK",
+    "hex": "#FBB51E",
+    "r": 251,
+    "g": 181,
+    "b": 30
+  },
+  {
+    "code": "300",
+    "name": "Citrus - LT",
+    "hex": "#F7DD9F",
+    "r": 247,
+    "g": 221,
+    "b": 159
+  },
+  {
+    "code": "301",
+    "name": "Citrus",
+    "hex": "#F5D484",
+    "r": 245,
+    "g": 212,
+    "b": 132
+  },
+  {
+    "code": "302",
+    "name": "Citrus - MED LT",
+    "hex": "#FABD48",
+    "r": 250,
+    "g": 189,
+    "b": 72
+  },
+  {
+    "code": "303",
+    "name": "Citrus - MED",
+    "hex": "#FA9517",
+    "r": 250,
+    "g": 149,
+    "b": 23
+  },
+  {
+    "code": "304",
+    "name": "Citrus - DK",
+    "hex": "#F77B0D",
+    "r": 247,
+    "g": 123,
+    "b": 13
+  },
+  {
+    "code": "305",
+    "name": "Topaz - LT",
+    "hex": "#F9C654",
+    "r": 249,
+    "g": 198,
+    "b": 84
+  },
+  {
+    "code": "306",
+    "name": "Topaz - MED LT",
+    "hex": "#EDA231",
+    "r": 237,
+    "g": 162,
+    "b": 49
+  },
+  {
+    "code": "307",
+    "name": "Topaz - MED",
+    "hex": "#DE8E17",
+    "r": 222,
+    "g": 142,
+    "b": 23
+  },
+  {
+    "code": "308",
+    "name": "Topaz - MED DK",
+    "hex": "#BD6E1A",
+    "r": 189,
+    "g": 110,
+    "b": 26
+  },
+  {
+    "code": "309",
+    "name": "Topaz - DK",
+    "hex": "#AD5F26",
+    "r": 173,
+    "g": 95,
+    "b": 38
+  },
+  {
+    "code": "310",
+    "name": "Topaz - VY DK",
+    "hex": "#944C22",
+    "r": 148,
+    "g": 76,
+    "b": 34
+  },
+  {
+    "code": "311",
+    "name": "Tangerine - VY LT",
+    "hex": "#F3BA71",
+    "r": 243,
+    "g": 186,
+    "b": 113
+  },
+  {
+    "code": "313",
+    "name": "Tangerine - LT",
+    "hex": "#FAAA55",
+    "r": 250,
+    "g": 170,
+    "b": 85
+  },
+  {
+    "code": "314",
+    "name": "Tangerine - MED LT",
+    "hex": "#F58916",
+    "r": 245,
+    "g": 137,
+    "b": 22
+  },
+  {
+    "code": "316",
+    "name": "Tangerine - DK",
+    "hex": "#FA7017",
+    "r": 250,
+    "g": 112,
+    "b": 23
+  },
+  {
+    "code": "323",
+    "name": "Apricot - LT",
+    "hex": "#F9884F",
+    "r": 249,
+    "g": 136,
+    "b": 79
+  },
+  {
+    "code": "324",
+    "name": "Apricot - MED",
+    "hex": "#ED6E32",
+    "r": 237,
+    "g": 110,
+    "b": 50
+  },
+  {
+    "code": "326",
+    "name": "Apricot - DK",
+    "hex": "#CF460F",
+    "r": 207,
+    "g": 70,
+    "b": 15
+  },
+  {
+    "code": "328",
+    "name": "Melon - LT",
+    "hex": "#FC8E75",
+    "r": 252,
+    "g": 142,
+    "b": 117
+  },
+  {
+    "code": "329",
+    "name": "Melon - DK",
+    "hex": "#F86E45",
+    "r": 248,
+    "g": 110,
+    "b": 69
+  },
+  {
+    "code": "330",
+    "name": "Melon - DK",
+    "hex": "#F75D1F",
+    "r": 247,
+    "g": 93,
+    "b": 31
+  },
+  {
+    "code": "332",
+    "name": "Blaze - LT",
+    "hex": "#F6451F",
+    "r": 246,
+    "g": 69,
+    "b": 31
+  },
+  {
+    "code": "333",
+    "name": "Blaze - MED LT",
+    "hex": "#E62714",
+    "r": 230,
+    "g": 39,
+    "b": 20
+  },
+  {
+    "code": "334",
+    "name": "Blaze - MED",
+    "hex": "#E8130F",
+    "r": 232,
+    "g": 19,
+    "b": 15
+  },
+  {
+    "code": "335",
+    "name": "Blaze - DK",
+    "hex": "#E1090D",
+    "r": 225,
+    "g": 9,
+    "b": 13
+  },
+  {
+    "code": "336",
+    "name": "Terra Cotta - LT",
+    "hex": "#EF9E79",
+    "r": 239,
+    "g": 158,
+    "b": 121
+  },
+  {
+    "code": "337",
+    "name": "Terra Cotta - MED LT",
+    "hex": "#E28B6E",
+    "r": 226,
+    "g": 139,
+    "b": 110
+  },
+  {
+    "code": "338",
+    "name": "Terra Cotta",
+    "hex": "#CA6E58",
+    "r": 202,
+    "g": 110,
+    "b": 88
+  },
+  {
+    "code": "339",
+    "name": "Terra Cotta - MED",
+    "hex": "#B13F28",
+    "r": 177,
+    "g": 63,
+    "b": 40
+  },
+  {
+    "code": "340",
+    "name": "Terra Cotta - MED DK",
+    "hex": "#9D3022",
+    "r": 157,
+    "g": 48,
+    "b": 34
+  },
+  {
+    "code": "341",
+    "name": "Terra Cotta - DK",
+    "hex": "#8D2419",
+    "r": 141,
+    "g": 36,
+    "b": 25
+  },
+  {
+    "code": "342",
+    "name": "Lilac - LT",
+    "hex": "#D9BEDD",
+    "r": 217,
+    "g": 190,
+    "b": 221
+  },
+  {
+    "code": "343",
+    "name": "Slate Blue",
+    "hex": "#8CA2B4",
+    "r": 140,
+    "g": 162,
+    "b": 180
+  },
+  {
+    "code": "347",
+    "name": "Bark - LT",
+    "hex": "#D0925C",
+    "r": 208,
+    "g": 146,
+    "b": 92
+  },
+  {
+    "code": "349",
+    "name": "Bark - MED",
+    "hex": "#AA551B",
+    "r": 170,
+    "g": 85,
+    "b": 27
+  },
+  {
+    "code": "351",
+    "name": "Bark - MED DK",
+    "hex": "#8C2F18",
+    "r": 140,
+    "g": 47,
+    "b": 24
+  },
+  {
+    "code": "352",
+    "name": "Bark - DK",
+    "hex": "#6D1815",
+    "r": 109,
+    "g": 24,
+    "b": 21
+  },
+  {
+    "code": "355",
+    "name": "Mocha - MED",
+    "hex": "#93421A",
+    "r": 147,
+    "g": 66,
+    "b": 26
+  },
+  {
+    "code": "357",
+    "name": "Mocha - DK",
+    "hex": "#742B11",
+    "r": 116,
+    "g": 43,
+    "b": 17
+  },
+  {
+    "code": "358",
+    "name": "Coffee",
+    "hex": "#75371A",
+    "r": 117,
+    "g": 55,
+    "b": 26
+  },
+  {
+    "code": "359",
+    "name": "Coffee - MED",
+    "hex": "#682D12",
+    "r": 104,
+    "g": 45,
+    "b": 18
+  },
+  {
+    "code": "360",
+    "name": "Coffee - DK",
+    "hex": "#532B19",
+    "r": 83,
+    "g": 43,
+    "b": 25
+  },
+  {
+    "code": "361",
+    "name": "Nutmeg - LT",
+    "hex": "#EEC38A",
+    "r": 238,
+    "g": 195,
+    "b": 138
+  },
+  {
+    "code": "362",
+    "name": "Nutmeg - MED LT",
+    "hex": "#E1A266",
+    "r": 225,
+    "g": 162,
+    "b": 102
+  },
+  {
+    "code": "363",
+    "name": "Nutmeg - MED",
+    "hex": "#E09638",
+    "r": 224,
+    "g": 150,
+    "b": 56
+  },
+  {
+    "code": "365",
+    "name": "Nutmeg - DK",
+    "hex": "#A96014",
+    "r": 169,
+    "g": 96,
+    "b": 20
+  },
+  {
+    "code": "366",
+    "name": "Spice - VY LT",
+    "hex": "#E9C797",
+    "r": 233,
+    "g": 199,
+    "b": 151
+  },
+  {
+    "code": "367",
+    "name": "Spice - LT",
+    "hex": "#E3B386",
+    "r": 227,
+    "g": 179,
+    "b": 134
+  },
+  {
+    "code": "368",
+    "name": "Spice - MED LT",
+    "hex": "#D29A64",
+    "r": 210,
+    "g": 154,
+    "b": 100
+  },
+  {
+    "code": "369",
+    "name": "Spice - MED",
+    "hex": "#B87243",
+    "r": 184,
+    "g": 114,
+    "b": 67
+  },
+  {
+    "code": "370",
+    "name": "Spice - MED DK",
+    "hex": "#97491B",
+    "r": 151,
+    "g": 73,
+    "b": 27
+  },
+  {
+    "code": "371",
+    "name": "Spice - DK",
+    "hex": "#823A17",
+    "r": 130,
+    "g": 58,
+    "b": 23
+  },
+  {
+    "code": "372",
+    "name": "Desert - LT",
+    "hex": "#E3BB85",
+    "r": 227,
+    "g": 187,
+    "b": 133
+  },
+  {
+    "code": "373",
+    "name": "Desert - MED",
+    "hex": "#C4975E",
+    "r": 196,
+    "g": 151,
+    "b": 94
+  },
+  {
+    "code": "374",
+    "name": "Desert - MED",
+    "hex": "#A36E36",
+    "r": 163,
+    "g": 110,
+    "b": 54
+  },
+  {
+    "code": "375",
+    "name": "Desert - DK",
+    "hex": "#885A23",
+    "r": 136,
+    "g": 90,
+    "b": 35
+  },
+  {
+    "code": "376",
+    "name": "Fawn - LT",
+    "hex": "#D7AD98",
+    "r": 215,
+    "g": 173,
+    "b": 152
+  },
+  {
+    "code": "378",
+    "name": "Fawn - MED",
+    "hex": "#A68068",
+    "r": 166,
+    "g": 128,
+    "b": 104
+  },
+  {
+    "code": "379",
+    "name": "Fawn - DK",
+    "hex": "#8D6149",
+    "r": 141,
+    "g": 97,
+    "b": 73
+  },
+  {
+    "code": "380",
+    "name": "Fudge",
+    "hex": "#472117",
+    "r": 71,
+    "g": 33,
+    "b": 23
+  },
+  {
+    "code": "381",
+    "name": "Fudge - MED",
+    "hex": "#3D1D11",
+    "r": 61,
+    "g": 29,
+    "b": 17
+  },
+  {
+    "code": "382",
+    "name": "Fudge - DK",
+    "hex": "#361C11",
+    "r": 54,
+    "g": 28,
+    "b": 17
+  },
+  {
+    "code": "386",
+    "name": "Citrus - VY LT",
+    "hex": "#F5E7C9",
+    "r": 245,
+    "g": 231,
+    "b": 201
+  },
+  {
+    "code": "387",
+    "name": "Ecru",
+    "hex": "#EFDAB6",
+    "r": 239,
+    "g": 218,
+    "b": 182
+  },
+  {
+    "code": "388",
+    "name": "Ecru - MED",
+    "hex": "#C9B397",
+    "r": 201,
+    "g": 179,
+    "b": 151
+  },
+  {
+    "code": "390",
+    "name": "Linen - LT",
+    "hex": "#E5D7B8",
+    "r": 229,
+    "g": 215,
+    "b": 184
+  },
+  {
+    "code": "391",
+    "name": "Linen",
+    "hex": "#CABAA0",
+    "r": 202,
+    "g": 186,
+    "b": 160
+  },
+  {
+    "code": "392",
+    "name": "Linen - MED",
+    "hex": "#A38B6C",
+    "r": 163,
+    "g": 139,
+    "b": 108
+  },
+  {
+    "code": "393",
+    "name": "Linen - DK",
+    "hex": "#766139",
+    "r": 118,
+    "g": 97,
+    "b": 57
+  },
+  {
+    "code": "397",
+    "name": "Gray - LT",
+    "hex": "#C5C1B3",
+    "r": 197,
+    "g": 193,
+    "b": 179
+  },
+  {
+    "code": "398",
+    "name": "Gray",
+    "hex": "#AFB0AD",
+    "r": 175,
+    "g": 176,
+    "b": 173
+  },
+  {
+    "code": "399",
+    "name": "Gray - MED LT",
+    "hex": "#929293",
+    "r": 146,
+    "g": 146,
+    "b": 147
+  },
+  {
+    "code": "400",
+    "name": "Gray - MED",
+    "hex": "#58565A",
+    "r": 88,
+    "g": 86,
+    "b": 90
+  },
+  {
+    "code": "401",
+    "name": "Gray - DK",
+    "hex": "#3E3A41",
+    "r": 62,
+    "g": 58,
+    "b": 65
+  },
+  {
+    "code": "403",
+    "name": "Black",
+    "hex": "#000000",
+    "r": 0,
+    "g": 0,
+    "b": 0
+  },
+  {
+    "code": "410",
+    "name": "Ice Blue - DK",
+    "hex": "#0078A9",
+    "r": 0,
+    "g": 120,
+    "b": 169
+  },
+  {
+    "code": "433",
+    "name": "Ice Blue",
+    "hex": "#00A6DE",
+    "r": 0,
+    "g": 166,
+    "b": 222
+  },
+  {
+    "code": "681",
+    "name": "Forest - DK",
+    "hex": "#555733",
+    "r": 85,
+    "g": 87,
+    "b": 51
+  },
+  {
+    "code": "683",
+    "name": "Turf Green",
+    "hex": "#1F433A",
+    "r": 31,
+    "g": 67,
+    "b": 58
+  },
+  {
+    "code": "778",
+    "name": "Flesh - LT",
+    "hex": "#EEC6AB",
+    "r": 238,
+    "g": 198,
+    "b": 171
+  },
+  {
+    "code": "779",
+    "name": "Blue Mist - MED DK",
+    "hex": "#4D787B",
+    "r": 77,
+    "g": 120,
+    "b": 123
+  },
+  {
+    "code": "830",
+    "name": "Sierra - VY LT",
+    "hex": "#D1BF9E",
+    "r": 209,
+    "g": 191,
+    "b": 158
+  },
+  {
+    "code": "831",
+    "name": "Sierra - LT",
+    "hex": "#C6AE8A",
+    "r": 198,
+    "g": 174,
+    "b": 138
+  },
+  {
+    "code": "832",
+    "name": "Sierra - MED",
+    "hex": "#9D8360",
+    "r": 157,
+    "g": 131,
+    "b": 96
+  },
+  {
+    "code": "842",
+    "name": "Fern Green - LT",
+    "hex": "#C1B879",
+    "r": 193,
+    "g": 184,
+    "b": 121
+  },
+  {
+    "code": "843",
+    "name": "Fern Green",
+    "hex": "#8A8948",
+    "r": 138,
+    "g": 137,
+    "b": 72
+  },
+  {
+    "code": "844",
+    "name": "Fern Green - MED",
+    "hex": "#817731",
+    "r": 129,
+    "g": 119,
+    "b": 49
+  },
+  {
+    "code": "845",
+    "name": "Fern Green - MED DK",
+    "hex": "#615B20",
+    "r": 97,
+    "g": 91,
+    "b": 32
+  },
+  {
+    "code": "846",
+    "name": "Fern Green - DK",
+    "hex": "#46410B",
+    "r": 70,
+    "g": 65,
+    "b": 11
+  },
+  {
+    "code": "847",
+    "name": "Blue Mist - VY LT",
+    "hex": "#D6DED7",
+    "r": 214,
+    "g": 222,
+    "b": 215
+  },
+  {
+    "code": "848",
+    "name": "Blue Mist",
+    "hex": "#AFBFBA",
+    "r": 175,
+    "g": 191,
+    "b": 186
+  },
+  {
+    "code": "849",
+    "name": "Blue Mist - MED LT",
+    "hex": "#9CAAAB",
+    "r": 156,
+    "g": 170,
+    "b": 171
+  },
+  {
+    "code": "850",
+    "name": "Blue Mist - MED",
+    "hex": "#7A8B8C",
+    "r": 122,
+    "g": 139,
+    "b": 140
+  },
+  {
+    "code": "851",
+    "name": "Blue Mist - DK",
+    "hex": "#295056",
+    "r": 41,
+    "g": 80,
+    "b": 86
+  },
+  {
+    "code": "852",
+    "name": "Turf - VY LT",
+    "hex": "#E3CF9F",
+    "r": 227,
+    "g": 207,
+    "b": 159
+  },
+  {
+    "code": "853",
+    "name": "Turf - LT",
+    "hex": "#BEA975",
+    "r": 190,
+    "g": 169,
+    "b": 117
+  },
+  {
+    "code": "854",
+    "name": "Turf - MED LT",
+    "hex": "#A28D53",
+    "r": 162,
+    "g": 141,
+    "b": 83
+  },
+  {
+    "code": "855",
+    "name": "Turf - MED",
+    "hex": "#997F43",
+    "r": 153,
+    "g": 127,
+    "b": 67
+  },
+  {
+    "code": "856",
+    "name": "Turf - DK",
+    "hex": "#7C6A2F",
+    "r": 124,
+    "g": 106,
+    "b": 47
+  },
+  {
+    "code": "858",
+    "name": "Laurel Green - LT",
+    "hex": "#A3AE8F",
+    "r": 163,
+    "g": 174,
+    "b": 143
+  },
+  {
+    "code": "859",
+    "name": "Laurel Green",
+    "hex": "#8B9570",
+    "r": 139,
+    "g": 149,
+    "b": 112
+  },
+  {
+    "code": "860",
+    "name": "Laurel Green - MED LT",
+    "hex": "#727E5B",
+    "r": 114,
+    "g": 126,
+    "b": 91
+  },
+  {
+    "code": "861",
+    "name": "Laurel Green - MED",
+    "hex": "#4A5937",
+    "r": 74,
+    "g": 89,
+    "b": 55
+  },
+  {
+    "code": "862",
+    "name": "Laurel Green - DK",
+    "hex": "#314424",
+    "r": 49,
+    "g": 68,
+    "b": 36
+  },
+  {
+    "code": "868",
+    "name": "Flesh - MED",
+    "hex": "#EAA68E",
+    "r": 234,
+    "g": 166,
+    "b": 142
+  },
+  {
+    "code": "869",
+    "name": "Amethyst - LT",
+    "hex": "#C4B0B9",
+    "r": 196,
+    "g": 176,
+    "b": 185
+  },
+  {
+    "code": "870",
+    "name": "Amethyst - MED LT",
+    "hex": "#AB92A8",
+    "r": 171,
+    "g": 146,
+    "b": 168
+  },
+  {
+    "code": "871",
+    "name": "Amethyst - MED LT",
+    "hex": "#816175",
+    "r": 129,
+    "g": 97,
+    "b": 117
+  },
+  {
+    "code": "872",
+    "name": "Amethyst - MED",
+    "hex": "#744F68",
+    "r": 116,
+    "g": 79,
+    "b": 104
+  },
+  {
+    "code": "873",
+    "name": "Amethyst - DK",
+    "hex": "#583147",
+    "r": 88,
+    "g": 49,
+    "b": 71
+  },
+  {
+    "code": "874",
+    "name": "Saffron - MED",
+    "hex": "#D6AF5C",
+    "r": 214,
+    "g": 175,
+    "b": 92
+  },
+  {
+    "code": "875",
+    "name": "Pine - LT",
+    "hex": "#92B69F",
+    "r": 146,
+    "g": 182,
+    "b": 159
+  },
+  {
+    "code": "876",
+    "name": "Pine",
+    "hex": "#609079",
+    "r": 96,
+    "g": 144,
+    "b": 121
+  },
+  {
+    "code": "877",
+    "name": "Pine - MED",
+    "hex": "#417160",
+    "r": 65,
+    "g": 113,
+    "b": 96
+  },
+  {
+    "code": "878",
+    "name": "Pine - MED DK",
+    "hex": "#2B5446",
+    "r": 43,
+    "g": 84,
+    "b": 70
+  },
+  {
+    "code": "879",
+    "name": "Pine - DK",
+    "hex": "#114C38",
+    "r": 17,
+    "g": 76,
+    "b": 56
+  },
+  {
+    "code": "880",
+    "name": "Copper - LT",
+    "hex": "#E2C0A5",
+    "r": 226,
+    "g": 192,
+    "b": 165
+  },
+  {
+    "code": "881",
+    "name": "Copper",
+    "hex": "#E9BA98",
+    "r": 233,
+    "g": 186,
+    "b": 152
+  },
+  {
+    "code": "882",
+    "name": "Copper - MED LT",
+    "hex": "#DC9476",
+    "r": 220,
+    "g": 148,
+    "b": 118
+  },
+  {
+    "code": "883",
+    "name": "Copper - MED",
+    "hex": "#BD7255",
+    "r": 189,
+    "g": 114,
+    "b": 85
+  },
+  {
+    "code": "884",
+    "name": "Copper - DK",
+    "hex": "#9A432E",
+    "r": 154,
+    "g": 67,
+    "b": 46
+  },
+  {
+    "code": "885",
+    "name": "Sand Stone - LT",
+    "hex": "#F5E2B4",
+    "r": 245,
+    "g": 226,
+    "b": 180
+  },
+  {
+    "code": "886",
+    "name": "Sand Stone",
+    "hex": "#E7CE87",
+    "r": 231,
+    "g": 206,
+    "b": 135
+  },
+  {
+    "code": "887",
+    "name": "Sand Stone - MED LT",
+    "hex": "#D5B471",
+    "r": 213,
+    "g": 180,
+    "b": 113
+  },
+  {
+    "code": "888",
+    "name": "Sand Stone - MED DK",
+    "hex": "#A98038",
+    "r": 169,
+    "g": 128,
+    "b": 56
+  },
+  {
+    "code": "889",
+    "name": "Sand Stone - MED DK",
+    "hex": "#6F4B1A",
+    "r": 111,
+    "g": 75,
+    "b": 26
+  },
+  {
+    "code": "890",
+    "name": "Brass - LT",
+    "hex": "#D1943F",
+    "r": 209,
+    "g": 148,
+    "b": 63
+  },
+  {
+    "code": "891",
+    "name": "Brass",
+    "hex": "#EABD6F",
+    "r": 234,
+    "g": 189,
+    "b": 111
+  },
+  {
+    "code": "892",
+    "name": "Rose Wine - LT",
+    "hex": "#F3D3C5",
+    "r": 243,
+    "g": 211,
+    "b": 197
+  },
+  {
+    "code": "893",
+    "name": "Rose Wine",
+    "hex": "#EEB3A7",
+    "r": 238,
+    "g": 179,
+    "b": 167
+  },
+  {
+    "code": "894",
+    "name": "Rose Wine - MED LT",
+    "hex": "#DF9A97",
+    "r": 223,
+    "g": 154,
+    "b": 151
+  },
+  {
+    "code": "895",
+    "name": "Rose Wine - MED",
+    "hex": "#D1717A",
+    "r": 209,
+    "g": 113,
+    "b": 122
+  },
+  {
+    "code": "896",
+    "name": "Rose Wine - DK",
+    "hex": "#A2424F",
+    "r": 162,
+    "g": 66,
+    "b": 79
+  },
+  {
+    "code": "897",
+    "name": "Rose Wine - VY DK",
+    "hex": "#701A24",
+    "r": 112,
+    "g": 26,
+    "b": 36
+  },
+  {
+    "code": "898",
+    "name": "Sierra",
+    "hex": "#876B3E",
+    "r": 135,
+    "g": 107,
+    "b": 62
+  },
+  {
+    "code": "899",
+    "name": "Tawny - LT",
+    "hex": "#B29B7E",
+    "r": 178,
+    "g": 155,
+    "b": 126
+  },
+  {
+    "code": "900",
+    "name": "Pewter - LT",
+    "hex": "#A9A995",
+    "r": 169,
+    "g": 169,
+    "b": 149
+  },
+  {
+    "code": "901",
+    "name": "Tawny - MED",
+    "hex": "#B67A27",
+    "r": 182,
+    "g": 122,
+    "b": 39
+  },
+  {
+    "code": "903",
+    "name": "Tawny - MED",
+    "hex": "#897050",
+    "r": 137,
+    "g": 112,
+    "b": 80
+  },
+  {
+    "code": "904",
+    "name": "Mocha Brown - DK",
+    "hex": "#5F4D31",
+    "r": 95,
+    "g": 77,
+    "b": 49
+  },
+  {
+    "code": "905",
+    "name": "Tawny - DK",
+    "hex": "#41321C",
+    "r": 65,
+    "g": 50,
+    "b": 28
+  },
+  {
+    "code": "906",
+    "name": "Brass - DK",
+    "hex": "#6A480D",
+    "r": 106,
+    "g": 72,
+    "b": 13
+  },
+  {
+    "code": "907",
+    "name": "Saffron - DK",
+    "hex": "#B68B28",
+    "r": 182,
+    "g": 139,
+    "b": 40
+  },
+  {
+    "code": "914",
+    "name": "Flesh - MED DK",
+    "hex": "#C17B5D",
+    "r": 193,
+    "g": 123,
+    "b": 93
+  },
+  {
+    "code": "920",
+    "name": "Denim - LT",
+    "hex": "#728D9E",
+    "r": 114,
+    "g": 141,
+    "b": 158
+  },
+  {
+    "code": "921",
+    "name": "Denim - MED",
+    "hex": "#567080",
+    "r": 86,
+    "g": 112,
+    "b": 128
+  },
+  {
+    "code": "922",
+    "name": "Denim - DK",
+    "hex": "#41596A",
+    "r": 65,
+    "g": 89,
+    "b": 106
+  },
+  {
+    "code": "923",
+    "name": "Emerald - VY DK",
+    "hex": "#005D30",
+    "r": 0,
+    "g": 93,
+    "b": 48
+  },
+  {
+    "code": "924",
+    "name": "Olive Green - VY DK",
+    "hex": "#5E590E",
+    "r": 94,
+    "g": 89,
+    "b": 14
+  },
+  {
+    "code": "925",
+    "name": "Tangerine Very",
+    "hex": "#E95207",
+    "r": 233,
+    "g": 82,
+    "b": 7
+  },
+  {
+    "code": "926",
+    "name": "Ecru - VY LT",
+    "hex": "#F9EDD2",
+    "r": 249,
+    "g": 237,
+    "b": 210
+  },
+  {
+    "code": "928",
+    "name": "Larkspur - LT",
+    "hex": "#AAD9DF",
+    "r": 170,
+    "g": 217,
+    "b": 223
+  },
+  {
+    "code": "933",
+    "name": "Fawn - VY LT",
+    "hex": "#F0CFB3",
+    "r": 240,
+    "g": 207,
+    "b": 179
+  },
+  {
+    "code": "936",
+    "name": "Fawn - VY DK",
+    "hex": "#7F3D26",
+    "r": 127,
+    "g": 61,
+    "b": 38
+  },
+  {
+    "code": "939",
+    "name": "Stormy Blue - MED",
+    "hex": "#7982A9",
+    "r": 121,
+    "g": 130,
+    "b": 169
+  },
+  {
+    "code": "940",
+    "name": "Stormy Blue - MED DK",
+    "hex": "#3C5090",
+    "r": 60,
+    "g": 80,
+    "b": 144
+  },
+  {
+    "code": "941",
+    "name": "Stormy Blue - VY DK",
+    "hex": "#3C477D",
+    "r": 60,
+    "g": 71,
+    "b": 125
+  },
+  {
+    "code": "942",
+    "name": "Wheat - LT",
+    "hex": "#EAC381",
+    "r": 234,
+    "g": 195,
+    "b": 129
+  },
+  {
+    "code": "943",
+    "name": "Wheat - MED",
+    "hex": "#C99D57",
+    "r": 201,
+    "g": 157,
+    "b": 87
+  },
+  {
+    "code": "944",
+    "name": "Wheat - DK",
+    "hex": "#854E1C",
+    "r": 133,
+    "g": 78,
+    "b": 28
+  },
+  {
+    "code": "945",
+    "name": "Harvest - MED",
+    "hex": "#BEA558",
+    "r": 190,
+    "g": 165,
+    "b": 88
+  },
+  {
+    "code": "956",
+    "name": "Harvest - LT",
+    "hex": "#D1BF8B",
+    "r": 209,
+    "g": 191,
+    "b": 139
+  },
+  {
+    "code": "968",
+    "name": "Wineberry - LT",
+    "hex": "#E5ACAA",
+    "r": 229,
+    "g": 172,
+    "b": 170
+  },
+  {
+    "code": "969",
+    "name": "Wineberry - MED",
+    "hex": "#CE8F94",
+    "r": 206,
+    "g": 143,
+    "b": 148
+  },
+  {
+    "code": "970",
+    "name": "Wineberry - MED",
+    "hex": "#AB5D74",
+    "r": 171,
+    "g": 93,
+    "b": 116
+  },
+  {
+    "code": "972",
+    "name": "Wineberry - DK",
+    "hex": "#8A3059",
+    "r": 138,
+    "g": 48,
+    "b": 89
+  },
+  {
+    "code": "975",
+    "name": "Sea Blue - LT",
+    "hex": "#AAC5CB",
+    "r": 170,
+    "g": 197,
+    "b": 203
+  },
+  {
+    "code": "976",
+    "name": "Sea Blue - MED LT",
+    "hex": "#8DACB9",
+    "r": 141,
+    "g": 172,
+    "b": 185
+  },
+  {
+    "code": "977",
+    "name": "Sea Blue - MED",
+    "hex": "#6189AA",
+    "r": 97,
+    "g": 137,
+    "b": 170
+  },
+  {
+    "code": "978",
+    "name": "Sea Blue - MED DK",
+    "hex": "#467196",
+    "r": 70,
+    "g": 113,
+    "b": 150
+  },
+  {
+    "code": "979",
+    "name": "Sea Blue - DK",
+    "hex": "#185073",
+    "r": 24,
+    "g": 80,
+    "b": 115
+  },
+  {
+    "code": "1001",
+    "name": "Antique Gold - MED",
+    "hex": "#D26C10",
+    "r": 210,
+    "g": 108,
+    "b": 16
+  },
+  {
+    "code": "1002",
+    "name": "Antique Gold - LT",
+    "hex": "#ED8B1D",
+    "r": 237,
+    "g": 139,
+    "b": 29
+  },
+  {
+    "code": "1003",
+    "name": "Amberglow",
+    "hex": "#DD6C36",
+    "r": 221,
+    "g": 108,
+    "b": 54
+  },
+  {
+    "code": "1004",
+    "name": "Apricot - VY DK",
+    "hex": "#A53D14",
+    "r": 165,
+    "g": 61,
+    "b": 20
+  },
+  {
+    "code": "1005",
+    "name": "Cherry Red - MED",
+    "hex": "#8D0821",
+    "r": 141,
+    "g": 8,
+    "b": 33
+  },
+  {
+    "code": "1006",
+    "name": "Cherry Red",
+    "hex": "#9B0018",
+    "r": 155,
+    "g": 0,
+    "b": 24
+  },
+  {
+    "code": "1007",
+    "name": "Chicory - DK",
+    "hex": "#A05945",
+    "r": 160,
+    "g": 89,
+    "b": 69
+  },
+  {
+    "code": "1008",
+    "name": "Chicory - MED",
+    "hex": "#CF9278",
+    "r": 207,
+    "g": 146,
+    "b": 120
+  },
+  {
+    "code": "1009",
+    "name": "Copper - VY LT",
+    "hex": "#F7DCC2",
+    "r": 247,
+    "g": 220,
+    "b": 194
+  },
+  {
+    "code": "1010",
+    "name": "Cinnamon - VY LT",
+    "hex": "#FDD9B4",
+    "r": 253,
+    "g": 217,
+    "b": 180
+  },
+  {
+    "code": "1011",
+    "name": "Flesh - VY LT",
+    "hex": "#F8DCC6",
+    "r": 248,
+    "g": 220,
+    "b": 198
+  },
+  {
+    "code": "1012",
+    "name": "Chicory - LT",
+    "hex": "#F5C0A6",
+    "r": 245,
+    "g": 192,
+    "b": 166
+  },
+  {
+    "code": "1013",
+    "name": "Brick - MED",
+    "hex": "#C6705E",
+    "r": 198,
+    "g": 112,
+    "b": 94
+  },
+  {
+    "code": "1014",
+    "name": "Brick - VY DK",
+    "hex": "#9E1F21",
+    "r": 158,
+    "g": 31,
+    "b": 33
+  },
+  {
+    "code": "1015",
+    "name": "Brick - DK",
+    "hex": "#900911",
+    "r": 144,
+    "g": 9,
+    "b": 17
+  },
+  {
+    "code": "1016",
+    "name": "Antique Mauve - LT",
+    "hex": "#D39BA7",
+    "r": 211,
+    "g": 155,
+    "b": 167
+  },
+  {
+    "code": "1017",
+    "name": "Antique",
+    "hex": "#BE7B8E",
+    "r": 190,
+    "g": 123,
+    "b": 142
+  },
+  {
+    "code": "1018",
+    "name": "Antique Mauve - DK",
+    "hex": "#9C5965",
+    "r": 156,
+    "g": 89,
+    "b": 101
+  },
+  {
+    "code": "1019",
+    "name": "Antique Mauve - VY DK",
+    "hex": "#863F50",
+    "r": 134,
+    "g": 63,
+    "b": 80
+  },
+  {
+    "code": "1020",
+    "name": "Peony - VY LT",
+    "hex": "#F1BEB6",
+    "r": 241,
+    "g": 190,
+    "b": 182
+  },
+  {
+    "code": "1021",
+    "name": "Peony - LT",
+    "hex": "#E9ABA5",
+    "r": 233,
+    "g": 171,
+    "b": 165
+  },
+  {
+    "code": "1022",
+    "name": "Peony - MED LT",
+    "hex": "#E4847D",
+    "r": 228,
+    "g": 132,
+    "b": 125
+  },
+  {
+    "code": "1023",
+    "name": "Peony",
+    "hex": "#D66B71",
+    "r": 214,
+    "g": 107,
+    "b": 113
+  },
+  {
+    "code": "1024",
+    "name": "Peony - MED",
+    "hex": "#C65656",
+    "r": 198,
+    "g": 86,
+    "b": 86
+  },
+  {
+    "code": "1025",
+    "name": "Peony - MED DK",
+    "hex": "#AD1123",
+    "r": 173,
+    "g": 17,
+    "b": 35
+  },
+  {
+    "code": "1026",
+    "name": "Wineberry - VY LT",
+    "hex": "#F7CEC4",
+    "r": 247,
+    "g": 206,
+    "b": 196
+  },
+  {
+    "code": "1027",
+    "name": "Rose Wine - MED DK",
+    "hex": "#BC595E",
+    "r": 188,
+    "g": 89,
+    "b": 94
+  },
+  {
+    "code": "1028",
+    "name": "Raspberry - MED DK",
+    "hex": "#7C1C41",
+    "r": 124,
+    "g": 28,
+    "b": 65
+  },
+  {
+    "code": "1029",
+    "name": "Antique Rose - DK",
+    "hex": "#86103D",
+    "r": 134,
+    "g": 16,
+    "b": 61
+  },
+  {
+    "code": "1030",
+    "name": "Thistle - MED DK",
+    "hex": "#7363A6",
+    "r": 115,
+    "g": 99,
+    "b": 166
+  },
+  {
+    "code": "1031",
+    "name": "Antique Blue - LT",
+    "hex": "#C9DCE3",
+    "r": 201,
+    "g": 220,
+    "b": 227
+  },
+  {
+    "code": "1032",
+    "name": "Antique Blue - VY LT",
+    "hex": "#ABC2CF",
+    "r": 171,
+    "g": 194,
+    "b": 207
+  },
+  {
+    "code": "1033",
+    "name": "Antique Blue - LT",
+    "hex": "#8DA1B4",
+    "r": 141,
+    "g": 161,
+    "b": 180
+  },
+  {
+    "code": "1034",
+    "name": "Antique",
+    "hex": "#5D758C",
+    "r": 93,
+    "g": 117,
+    "b": 140
+  },
+  {
+    "code": "1035",
+    "name": "Antique Blue - DK",
+    "hex": "#2D3F54",
+    "r": 45,
+    "g": 63,
+    "b": 84
+  },
+  {
+    "code": "1036",
+    "name": "Antique Blue - VY DK",
+    "hex": "#233856",
+    "r": 35,
+    "g": 56,
+    "b": 86
+  },
+  {
+    "code": "1037",
+    "name": "Sea Blue - VY LT",
+    "hex": "#DEEBEC",
+    "r": 222,
+    "g": 235,
+    "b": 236
+  },
+  {
+    "code": "1038",
+    "name": "Glacier Blue - MED",
+    "hex": "#8BBDC7",
+    "r": 139,
+    "g": 189,
+    "b": 199
+  },
+  {
+    "code": "1039",
+    "name": "Glacier Blue - MED DK",
+    "hex": "#579CB1",
+    "r": 87,
+    "g": 156,
+    "b": 177
+  },
+  {
+    "code": "1040",
+    "name": "Pewter - MED",
+    "hex": "#888170",
+    "r": 136,
+    "g": 129,
+    "b": 112
+  },
+  {
+    "code": "1041",
+    "name": "Stone Gray - VY DK",
+    "hex": "#3C362B",
+    "r": 60,
+    "g": 54,
+    "b": 43
+  },
+  {
+    "code": "1042",
+    "name": "Pine - VY LT",
+    "hex": "#BFDAC0",
+    "r": 191,
+    "g": 218,
+    "b": 192
+  },
+  {
+    "code": "1043",
+    "name": "Grass Green - VY LT",
+    "hex": "#CEE5AD",
+    "r": 206,
+    "g": 229,
+    "b": 173
+  },
+  {
+    "code": "1044",
+    "name": "Grass Green - DK",
+    "hex": "#173D13",
+    "r": 23,
+    "g": 61,
+    "b": 19
+  },
+  {
+    "code": "1045",
+    "name": "Toast - LT",
+    "hex": "#CA874C",
+    "r": 202,
+    "g": 135,
+    "b": 76
+  },
+  {
+    "code": "1046",
+    "name": "Toast",
+    "hex": "#AC641F",
+    "r": 172,
+    "g": 100,
+    "b": 31
+  },
+  {
+    "code": "1047",
+    "name": "Cinnamon - LT",
+    "hex": "#F39F64",
+    "r": 243,
+    "g": 159,
+    "b": 100
+  },
+  {
+    "code": "1048",
+    "name": "Cinnamon - MED",
+    "hex": "#D46B34",
+    "r": 212,
+    "g": 107,
+    "b": 52
+  },
+  {
+    "code": "1049",
+    "name": "Cinnamon",
+    "hex": "#AE5023",
+    "r": 174,
+    "g": 80,
+    "b": 35
+  },
+  {
+    "code": "1050",
+    "name": "Tawnyu - MED DK",
+    "hex": "#694228",
+    "r": 105,
+    "g": 66,
+    "b": 40
+  },
+  {
+    "code": "1060",
+    "name": "Blue Violet - VY LT",
+    "hex": "#9EC6CD",
+    "r": 158,
+    "g": 198,
+    "b": 205
+  },
+  {
+    "code": "1062",
+    "name": "Peacock Blue",
+    "hex": "#6392A1",
+    "r": 99,
+    "g": 146,
+    "b": 161
+  },
+  {
+    "code": "1064",
+    "name": "Wedgewood - LT",
+    "hex": "#4B8297",
+    "r": 75,
+    "g": 130,
+    "b": 151
+  },
+  {
+    "code": "1066",
+    "name": "Wedgewood - DK",
+    "hex": "#1B576A",
+    "r": 27,
+    "g": 87,
+    "b": 106
+  },
+  {
+    "code": "1068",
+    "name": "Wedgewood - VY DK",
+    "hex": "#004457",
+    "r": 0,
+    "g": 68,
+    "b": 87
+  },
+  {
+    "code": "1070",
+    "name": "Sea Green - MED",
+    "hex": "#54AC99",
+    "r": 84,
+    "g": 172,
+    "b": 153
+  },
+  {
+    "code": "1072",
+    "name": "Sea Green - MED DK",
+    "hex": "#309C84",
+    "r": 48,
+    "g": 156,
+    "b": 132
+  },
+  {
+    "code": "1074",
+    "name": "Sea Green - DK",
+    "hex": "#008373",
+    "r": 0,
+    "g": 131,
+    "b": 115
+  },
+  {
+    "code": "1076",
+    "name": "Misty Green - DK",
+    "hex": "#007265",
+    "r": 0,
+    "g": 114,
+    "b": 101
+  },
+  {
+    "code": "1080",
+    "name": "Mocha Beige - LT",
+    "hex": "#C8A689",
+    "r": 200,
+    "g": 166,
+    "b": 137
+  },
+  {
+    "code": "1082",
+    "name": "Mocha Beige - MED",
+    "hex": "#9F816C",
+    "r": 159,
+    "g": 129,
+    "b": 108
+  },
+  {
+    "code": "1084",
+    "name": "Mocha Brown - MED",
+    "hex": "#846550",
+    "r": 132,
+    "g": 101,
+    "b": 80
+  },
+  {
+    "code": "1086",
+    "name": "Mocha Brown - DK",
+    "hex": "#5C4636",
+    "r": 92,
+    "g": 70,
+    "b": 54
+  },
+  {
+    "code": "1088",
+    "name": "Mocha Brown - VY DK",
+    "hex": "#3D2C23",
+    "r": 61,
+    "g": 44,
+    "b": 35
+  },
+  {
+    "code": "1089",
+    "name": "Electric Blue - MED",
+    "hex": "#0088D3",
+    "r": 0,
+    "g": 136,
+    "b": 211
+  },
+  {
+    "code": "1090",
+    "name": "Electric Blue",
+    "hex": "#3EA9EA",
+    "r": 62,
+    "g": 169,
+    "b": 234
+  },
+  {
+    "code": "1092",
+    "name": "Turquoise - LT",
+    "hex": "#99D8D2",
+    "r": 153,
+    "g": 216,
+    "b": 210
+  },
+  {
+    "code": "1094",
+    "name": "Cranberry - VY LT",
+    "hex": "#FC9EC5",
+    "r": 252,
+    "g": 158,
+    "b": 197
+  },
+  {
+    "code": "1096",
+    "name": "Blue Violet - LT",
+    "hex": "#9FB3C1",
+    "r": 159,
+    "g": 179,
+    "b": 193
+  },
+  {
+    "code": "1098",
+    "name": "Bright Red",
+    "hex": "#D41829",
+    "r": 212,
+    "g": 24,
+    "b": 41
+  },
+  {
+    "code": "4146",
+    "name": "Sportsman Flesh",
+    "hex": "#EABAA4",
+    "r": 234,
+    "g": 186,
+    "b": 164
+  },
+  {
+    "code": "5975",
+    "name": "Brick - DK",
+    "hex": "#B65245",
+    "r": 182,
+    "g": 82,
+    "b": 69
+  },
+  {
+    "code": "8581",
+    "name": "Stone Gray",
+    "hex": "#79725E",
+    "r": 121,
+    "g": 114,
+    "b": 94
+  },
+  {
+    "code": "9046",
+    "name": "Christmas Red",
+    "hex": "#C60019",
+    "r": 198,
+    "g": 0,
+    "b": 25
+  },
+  {
+    "code": "9159",
+    "name": "Glacier Blue",
+    "hex": "#B7DAE4",
+    "r": 183,
+    "g": 218,
+    "b": 228
+  }
+]
