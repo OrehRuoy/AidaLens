@@ -320,4 +320,37 @@ class AppLocalizationsIt extends AppLocalizations {
   @override
   String get aboutFooter =>
       'AidaLens è un’app indipendente, non affiliata a DMC o Anchor. 100% offline.';
+
+  @override
+  String get helpSection => 'Aiuto e note legali';
+
+  @override
+  String get privacyPolicy => 'Informativa sulla privacy';
+
+  @override
+  String get supportLabel => 'Supporto';
+
+  @override
+  String get linkOpenFailed => 'Impossibile aprire il link. Riprova.';
+
+  @override
+  String get restoreSuccess => 'Acquisti ripristinati.';
+
+  @override
+  String get restoreNothing => 'Nessun acquisto precedente da ripristinare.';
+
+  @override
+  String get restoreFailed => 'Impossibile ripristinare gli acquisti. Riprova.';
+
+  @override
+  String get storeUnavailableRetry => 'Store non disponibile — riprova.';
+
+  @override
+  String get purchaseFailed => 'Impossibile completare l’acquisto. Riprova.';
+
+  @override
+  String get purchaseSuccessLifetime => 'Lifetime Pro è sbloccato.';
+
+  @override
+  String get purchaseSuccessPack => 'Sono stati aggiunti 3 crediti motivo.';
 }

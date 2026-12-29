@@ -380,6 +380,7 @@ void main() {
         'app_fr.arb',
         'app_es.arb',
         'app_pt_BR.arb',
+        'app_pt.arb',
         'app_it.arb',
         'app_ko.arb',
         'app_ja.arb',

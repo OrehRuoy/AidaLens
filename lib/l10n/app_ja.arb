@@ -91,5 +91,16 @@
   "moreAppsSection": "AidaLens 開発者の姉妹アプリ",
   "sewLensTitle": "SewLens — ソーイング型紙",
   "sewLensDesc": "お洋服の写真から自分サイズの印刷用型紙を作成できます",
-  "aboutFooter": "AidaLensはDMCおよびAnchorとは提携していない独立アプリです。完全オフライン動作。"
+  "aboutFooter": "AidaLensはDMCおよびAnchorとは提携していない独立アプリです。完全オフライン動作。",
+  "helpSection": "ヘルプと法的情報",
+  "privacyPolicy": "プライバシーポリシー",
+  "supportLabel": "サポート",
+  "linkOpenFailed": "リンクを開けませんでした。もう一度お試しください。",
+  "restoreSuccess": "購入を復元しました。",
+  "restoreNothing": "復元できる以前の購入は見つかりませんでした。",
+  "restoreFailed": "購入を復元できませんでした。もう一度お試しください。",
+  "storeUnavailableRetry": "ストアを利用できません。もう一度お試しください。",
+  "purchaseFailed": "購入を完了できませんでした。もう一度お試しください。",
+  "purchaseSuccessLifetime": "Lifetime Proのロックが解除されました。",
+  "purchaseSuccessPack": "図案クレジットを3つ追加しました。"
 }

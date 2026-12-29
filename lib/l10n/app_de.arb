@@ -91,5 +91,16 @@
   "moreAppsSection": "Vom Entwickler von AidaLens",
   "sewLensTitle": "SewLens — Schnittmuster",
   "sewLensDesc": "Verwandle Kleidungsfotos in druckbare Schnittmuster nach Maß",
-  "aboutFooter": "AidaLens ist eine unabhängige App und nicht mit DMC oder Anchor verbunden. 100% offline."
+  "aboutFooter": "AidaLens ist eine unabhängige App und nicht mit DMC oder Anchor verbunden. 100% offline.",
+  "helpSection": "Hilfe & Rechtliches",
+  "privacyPolicy": "Datenschutzerklärung",
+  "supportLabel": "Support",
+  "linkOpenFailed": "Dieser Link konnte nicht geöffnet werden. Bitte versuche es erneut.",
+  "restoreSuccess": "Käufe wurden wiederhergestellt.",
+  "restoreNothing": "Es wurden keine früheren Käufe zum Wiederherstellen gefunden.",
+  "restoreFailed": "Käufe konnten nicht wiederhergestellt werden. Bitte versuche es erneut.",
+  "storeUnavailableRetry": "Store nicht verfügbar — bitte versuche es erneut.",
+  "purchaseFailed": "Der Kauf konnte nicht abgeschlossen werden. Bitte versuche es erneut.",
+  "purchaseSuccessLifetime": "Lifetime Pro ist freigeschaltet.",
+  "purchaseSuccessPack": "3 Muster-Guthaben wurden hinzugefügt."
 }

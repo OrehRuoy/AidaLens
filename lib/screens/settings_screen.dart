@@ -1,23 +1,59 @@
 import 'package:flutter/material.dart';
-import 'package:url_launcher/url_launcher.dart';
 
 import '../config/app_brand.dart';
 import '../l10n/app_localizations.dart';
 import '../state/app_controller.dart';
 import '../theme/app_theme.dart';
+import '../widgets/external_links.dart';
+import '../widgets/iap_notice_text.dart';
 import '../widgets/paywall_sheet.dart';
 
-class SettingsScreen extends StatelessWidget {
+class SettingsScreen extends StatefulWidget {
   const SettingsScreen({super.key, required this.controller});
 
   final AppController controller;
 
-  Future<void> _openSewLens() async {
-    final uri = Uri.parse(AppBrand.sewLensUrl);
-    if (await canLaunchUrl(uri)) {
-      await launchUrl(uri, mode: LaunchMode.externalApplication);
-    }
+  @override
+  State<SettingsScreen> createState() => _SettingsScreenState();
+}
+
+class _SettingsScreenState extends State<SettingsScreen> {
+  int _seenNoticeSeq = 0;
+
+  AppController get controller => widget.controller;
+
+  @override
+  void initState() {
+    super.initState();
+    _seenNoticeSeq = controller.iap.noticeSeq;
+    controller.iap.addListener(_onIapChanged);
   }
+
+  @override
+  void dispose() {
+    controller.iap.removeListener(_onIapChanged);
+    super.dispose();
+  }
+
+  void _onIapChanged() {
+    final iap = controller.iap;
+    if (iap.noticeSeq == _seenNoticeSeq) return;
+    _seenNoticeSeq = iap.noticeSeq;
+    final notice = iap.notice;
+    if (notice == null || !iap.hasUnconsumedNotice) return;
+    // A paywall sheet on top shows its own feedback.
+    if (!(ModalRoute.of(context)?.isCurrent ?? true)) return;
+    iap.consumeNotices(iap.noticeSeq);
+    final messenger = ScaffoldMessenger.maybeOf(context);
+    if (messenger == null) return;
+    messenger
+      ..hideCurrentSnackBar()
+      ..showSnackBar(
+        SnackBar(content: Text(iapNoticeText(AppLocalizations.of(context), notice))),
+      );
+  }
+
+  Future<void> _openSewLens() => openExternalLink(context, AppBrand.sewLensUrl);
 
   @override
   Widget build(BuildContext context) {
@@ -107,6 +143,36 @@ class SettingsScreen extends StatelessWidget {
                             leading: const Icon(Icons.restore_rounded),
                             title: Text(l10n.restorePurchases),
                             onTap: iap.restorePurchases,
+                          ),
+                        ],
+                      ),
+                    ),
+                    const SizedBox(height: 22),
+                    Text(l10n.helpSection, style: text.titleMedium),
+                    const SizedBox(height: 8),
+                    Card(
+                      child: Column(
+                        children: [
+                          ListTile(
+                            key: const Key('settings-privacy-policy'),
+                            leading: Icon(Icons.privacy_tip_outlined, color: scheme.primary),
+                            title: Text(l10n.privacyPolicy, style: text.titleMedium),
+                            trailing: const Icon(Icons.open_in_new_rounded, size: 20),
+                            onTap: () => openExternalLink(
+                              context,
+                              AppBrand.privacyPolicyUrl,
+                            ),
+                          ),
+                          const Divider(height: 1),
+                          ListTile(
+                            key: const Key('settings-support'),
+                            leading: Icon(Icons.help_outline_rounded, color: scheme.primary),
+                            title: Text(l10n.supportLabel, style: text.titleMedium),
+                            trailing: const Icon(Icons.open_in_new_rounded, size: 20),
+                            onTap: () => openExternalLink(
+                              context,
+                              AppBrand.supportUrl,
+                            ),
                           ),
                         ],
                       ),

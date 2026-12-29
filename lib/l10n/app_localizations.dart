@@ -659,6 +659,72 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'AidaLens is an independent app, not affiliated with DMC or Anchor. Works 100% offline.'**
   String get aboutFooter;
+
+  /// No description provided for @helpSection.
+  ///
+  /// In en, this message translates to:
+  /// **'Help & Legal'**
+  String get helpSection;
+
+  /// No description provided for @privacyPolicy.
+  ///
+  /// In en, this message translates to:
+  /// **'Privacy Policy'**
+  String get privacyPolicy;
+
+  /// No description provided for @supportLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Support'**
+  String get supportLabel;
+
+  /// No description provided for @linkOpenFailed.
+  ///
+  /// In en, this message translates to:
+  /// **'Couldn\'t open that link. Please try again.'**
+  String get linkOpenFailed;
+
+  /// No description provided for @restoreSuccess.
+  ///
+  /// In en, this message translates to:
+  /// **'Purchases restored.'**
+  String get restoreSuccess;
+
+  /// No description provided for @restoreNothing.
+  ///
+  /// In en, this message translates to:
+  /// **'No previous purchases found to restore.'**
+  String get restoreNothing;
+
+  /// No description provided for @restoreFailed.
+  ///
+  /// In en, this message translates to:
+  /// **'Couldn\'t restore purchases. Please try again.'**
+  String get restoreFailed;
+
+  /// No description provided for @storeUnavailableRetry.
+  ///
+  /// In en, this message translates to:
+  /// **'Store unavailable — please try again.'**
+  String get storeUnavailableRetry;
+
+  /// No description provided for @purchaseFailed.
+  ///
+  /// In en, this message translates to:
+  /// **'The purchase couldn\'t be completed. Please try again.'**
+  String get purchaseFailed;
+
+  /// No description provided for @purchaseSuccessLifetime.
+  ///
+  /// In en, this message translates to:
+  /// **'Lifetime Pro is unlocked.'**
+  String get purchaseSuccessLifetime;
+
+  /// No description provided for @purchaseSuccessPack.
+  ///
+  /// In en, this message translates to:
+  /// **'3 pattern credits added.'**
+  String get purchaseSuccessPack;
 }
 
 class _AppLocalizationsDelegate

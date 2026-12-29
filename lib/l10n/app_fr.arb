@@ -91,5 +91,16 @@
   "moreAppsSection": "Par le créateur d’AidaLens",
   "sewLensTitle": "SewLens — Patrons de couture",
   "sewLensDesc": "Transformez vos photos de vêtements en patrons imprimables sur mesure",
-  "aboutFooter": "AidaLens est une application indépendante, non affiliée à DMC ou Anchor. 100% hors ligne."
+  "aboutFooter": "AidaLens est une application indépendante, non affiliée à DMC ou Anchor. 100% hors ligne.",
+  "helpSection": "Aide et mentions légales",
+  "privacyPolicy": "Politique de confidentialité",
+  "supportLabel": "Assistance",
+  "linkOpenFailed": "Impossible d’ouvrir ce lien. Veuillez réessayer.",
+  "restoreSuccess": "Achats restaurés.",
+  "restoreNothing": "Aucun achat précédent à restaurer.",
+  "restoreFailed": "Impossible de restaurer les achats. Veuillez réessayer.",
+  "storeUnavailableRetry": "Boutique indisponible — veuillez réessayer.",
+  "purchaseFailed": "L’achat n’a pas pu être finalisé. Veuillez réessayer.",
+  "purchaseSuccessLifetime": "Lifetime Pro est débloqué.",
+  "purchaseSuccessPack": "3 crédits de motif ont été ajoutés."
 }

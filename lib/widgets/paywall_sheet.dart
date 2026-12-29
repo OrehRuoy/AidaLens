@@ -5,6 +5,8 @@ import '../l10n/app_localizations.dart';
 import '../services/analytics_service.dart';
 import '../services/iap_service.dart';
 import '../theme/app_theme.dart';
+import 'external_links.dart';
+import 'iap_notice_text.dart';
 
 /// Trustworthy, calm Warm Linen & Thread paywall sheet.
 /// Never hardcodes currency or price strings — pulls localized prices dynamically
@@ -56,6 +58,57 @@ class PaywallSheet extends StatefulWidget {
 }
 
 class _PaywallSheetState extends State<PaywallSheet> {
+  int _seenNoticeSeq = 0;
+  bool _closing = false;
+
+  @override
+  void initState() {
+    super.initState();
+    _seenNoticeSeq = widget.iap.noticeSeq;
+    widget.iap.addListener(_onIapChanged);
+  }
+
+  @override
+  void dispose() {
+    widget.iap.removeListener(_onIapChanged);
+    super.dispose();
+  }
+
+  void _onIapChanged() {
+    final iap = widget.iap;
+    if (iap.noticeSeq == _seenNoticeSeq) return;
+    _seenNoticeSeq = iap.noticeSeq;
+    final notice = iap.notice;
+    if (notice == null || !mounted || _closing) return;
+    iap.consumeNotices(iap.noticeSeq);
+
+    final restoredLifetime =
+        notice == IapNotice.restoreSuccess && iap.isLifetimePro;
+    if (isPurchaseSuccessNotice(notice) || restoredLifetime) {
+      _closeWithConfirmation(notice);
+      return;
+    }
+    final messenger = ScaffoldMessenger.maybeOf(context);
+    messenger
+      ?..hideCurrentSnackBar()
+      ..showSnackBar(
+        SnackBar(content: Text(iapNoticeText(AppLocalizations.of(context), notice))),
+      );
+  }
+
+  void _closeWithConfirmation(IapNotice notice) {
+    _closing = true;
+    final messenger = ScaffoldMessenger.maybeOf(context);
+    final text = iapNoticeText(AppLocalizations.of(context), notice);
+    final route = ModalRoute.of(context);
+    if (route != null && route.isCurrent) {
+      Navigator.of(context).pop(true);
+    }
+    messenger
+      ?..hideCurrentSnackBar()
+      ..showSnackBar(SnackBar(content: Text(text)));
+  }
+
   String _priceLabel(AppLocalizations l10n, String sku) {
     final price = widget.iap.localizedPriceFor(sku);
     if (price != null && price.isNotEmpty) return price;
@@ -203,6 +256,51 @@ class _PaywallSheetState extends State<PaywallSheet> {
                         : widget.iap.restorePurchases,
                     child: Text(l10n.restorePurchases),
                   ),
+                ),
+                const SizedBox(height: 2),
+                Wrap(
+                  alignment: WrapAlignment.center,
+                  crossAxisAlignment: WrapCrossAlignment.center,
+                  children: [
+                    TextButton(
+                      key: const Key('paywall-privacy-policy'),
+                      style: TextButton.styleFrom(
+                        visualDensity: VisualDensity.compact,
+                        foregroundColor: scheme.onSurfaceVariant,
+                        textStyle: const TextStyle(
+                          fontSize: 12.5,
+                          decoration: TextDecoration.underline,
+                        ),
+                      ),
+                      onPressed: () => openExternalLink(
+                        context,
+                        AppBrand.privacyPolicyUrl,
+                      ),
+                      child: Text(l10n.privacyPolicy),
+                    ),
+                    Text(
+                      '·',
+                      style: text.bodyMedium?.copyWith(
+                        color: scheme.onSurfaceVariant,
+                      ),
+                    ),
+                    TextButton(
+                      key: const Key('paywall-support'),
+                      style: TextButton.styleFrom(
+                        visualDensity: VisualDensity.compact,
+                        foregroundColor: scheme.onSurfaceVariant,
+                        textStyle: const TextStyle(
+                          fontSize: 12.5,
+                          decoration: TextDecoration.underline,
+                        ),
+                      ),
+                      onPressed: () => openExternalLink(
+                        context,
+                        AppBrand.supportUrl,
+                      ),
+                      child: Text(l10n.supportLabel),
+                    ),
+                  ],
                 ),
               ],
             ),

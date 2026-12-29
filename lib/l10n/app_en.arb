@@ -91,5 +91,16 @@
   "moreAppsSection": "From the Maker of AidaLens",
   "sewLensTitle": "SewLens — Sewing Patterns",
   "sewLensDesc": "Turn clothing photos into custom-fit printable sewing patterns",
-  "aboutFooter": "AidaLens is an independent app, not affiliated with DMC or Anchor. Works 100% offline."
+  "aboutFooter": "AidaLens is an independent app, not affiliated with DMC or Anchor. Works 100% offline.",
+  "helpSection": "Help & Legal",
+  "privacyPolicy": "Privacy Policy",
+  "supportLabel": "Support",
+  "linkOpenFailed": "Couldn't open that link. Please try again.",
+  "restoreSuccess": "Purchases restored.",
+  "restoreNothing": "No previous purchases found to restore.",
+  "restoreFailed": "Couldn't restore purchases. Please try again.",
+  "storeUnavailableRetry": "Store unavailable — please try again.",
+  "purchaseFailed": "The purchase couldn't be completed. Please try again.",
+  "purchaseSuccessLifetime": "Lifetime Pro is unlocked.",
+  "purchaseSuccessPack": "3 pattern credits added."
 }

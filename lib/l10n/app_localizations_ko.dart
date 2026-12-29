@@ -304,4 +304,37 @@ class AppLocalizationsKo extends AppLocalizations {
   @override
   String get aboutFooter =>
       'AidaLens는 DMC 또는 Anchor와 제휴하지 않은 독립 앱입니다. 100% 오프라인 동작.';
+
+  @override
+  String get helpSection => '도움말 및 법적 고지';
+
+  @override
+  String get privacyPolicy => '개인정보 처리방침';
+
+  @override
+  String get supportLabel => '지원';
+
+  @override
+  String get linkOpenFailed => '링크를 열 수 없습니다. 다시 시도해 주세요.';
+
+  @override
+  String get restoreSuccess => '구매 내역을 복원했습니다.';
+
+  @override
+  String get restoreNothing => '복원할 이전 구매 내역이 없습니다.';
+
+  @override
+  String get restoreFailed => '구매 내역을 복원하지 못했습니다. 다시 시도해 주세요.';
+
+  @override
+  String get storeUnavailableRetry => '스토어를 사용할 수 없습니다. 다시 시도해 주세요.';
+
+  @override
+  String get purchaseFailed => '구매를 완료하지 못했습니다. 다시 시도해 주세요.';
+
+  @override
+  String get purchaseSuccessLifetime => 'Lifetime Pro가 잠금 해제되었습니다.';
+
+  @override
+  String get purchaseSuccessPack => '도안 크레딧 3개가 추가되었습니다.';
 }

@@ -8,6 +8,11 @@ class AppBrand {
   static const String appStoreId = '6853718820';
   static const String appStoreUrl = 'https://apps.apple.com/app/id$appStoreId';
 
+  /// Public legal and support pages (App Review Guideline 5.1.1(i)).
+  static const String privacyPolicyUrl =
+      'https://orehruoy.com/AidaLens/privacy.html';
+  static const String supportUrl = 'https://orehruoy.com/AidaLens/#support';
+
   /// Intentional sister-app cross-link (same needlecraft maker).
   static const String sewLensUrl = 'https://apps.apple.com/app/id6830324321';
 

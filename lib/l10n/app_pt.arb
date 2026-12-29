@@ -91,5 +91,16 @@
   "moreAppsSection": "Do criador do AidaLens",
   "sewLensTitle": "SewLens — Moldes de costura",
   "sewLensDesc": "Transforme fotos de roupas em moldes imprimíveis sob medida",
-  "aboutFooter": "AidaLens é um app independente, sem vínculo com DMC ou Anchor. 100% offline."
+  "aboutFooter": "AidaLens é um app independente, sem vínculo com DMC ou Anchor. 100% offline.",
+  "helpSection": "Ajuda e informações legais",
+  "privacyPolicy": "Política de Privacidade",
+  "supportLabel": "Suporte",
+  "linkOpenFailed": "Não foi possível abrir essa ligação. Tente novamente.",
+  "restoreSuccess": "Compras restauradas.",
+  "restoreNothing": "Não foram encontradas compras anteriores para restaurar.",
+  "restoreFailed": "Não foi possível restaurar as compras. Tente novamente.",
+  "storeUnavailableRetry": "Loja indisponível — tente novamente.",
+  "purchaseFailed": "Não foi possível concluir a compra. Tente novamente.",
+  "purchaseSuccessLifetime": "O Lifetime Pro foi desbloqueado.",
+  "purchaseSuccessPack": "Foram adicionados 3 créditos de padrão."
 }

@@ -320,6 +320,43 @@ class AppLocalizationsPt extends AppLocalizations {
   @override
   String get aboutFooter =>
       'AidaLens é um app independente, sem vínculo com DMC ou Anchor. 100% offline.';
+
+  @override
+  String get helpSection => 'Ajuda e informações legais';
+
+  @override
+  String get privacyPolicy => 'Política de Privacidade';
+
+  @override
+  String get supportLabel => 'Suporte';
+
+  @override
+  String get linkOpenFailed =>
+      'Não foi possível abrir essa ligação. Tente novamente.';
+
+  @override
+  String get restoreSuccess => 'Compras restauradas.';
+
+  @override
+  String get restoreNothing =>
+      'Não foram encontradas compras anteriores para restaurar.';
+
+  @override
+  String get restoreFailed =>
+      'Não foi possível restaurar as compras. Tente novamente.';
+
+  @override
+  String get storeUnavailableRetry => 'Loja indisponível — tente novamente.';
+
+  @override
+  String get purchaseFailed =>
+      'Não foi possível concluir a compra. Tente novamente.';
+
+  @override
+  String get purchaseSuccessLifetime => 'O Lifetime Pro foi desbloqueado.';
+
+  @override
+  String get purchaseSuccessPack => 'Foram adicionados 3 créditos de padrão.';
 }
 
 /// The translations for Portuguese, as used in Brazil (`pt_BR`).
@@ -638,4 +675,41 @@ class AppLocalizationsPtBr extends AppLocalizationsPt {
   @override
   String get aboutFooter =>
       'AidaLens é um app independente, sem vínculo com DMC ou Anchor. 100% offline.';
+
+  @override
+  String get helpSection => 'Ajuda e informações legais';
+
+  @override
+  String get privacyPolicy => 'Política de Privacidade';
+
+  @override
+  String get supportLabel => 'Suporte';
+
+  @override
+  String get linkOpenFailed =>
+      'Não foi possível abrir esse link. Tente novamente.';
+
+  @override
+  String get restoreSuccess => 'Compras restauradas.';
+
+  @override
+  String get restoreNothing =>
+      'Nenhuma compra anterior foi encontrada para restaurar.';
+
+  @override
+  String get restoreFailed =>
+      'Não foi possível restaurar as compras. Tente novamente.';
+
+  @override
+  String get storeUnavailableRetry => 'Loja indisponível — tente novamente.';
+
+  @override
+  String get purchaseFailed =>
+      'Não foi possível concluir a compra. Tente novamente.';
+
+  @override
+  String get purchaseSuccessLifetime => 'O Lifetime Pro foi desbloqueado.';
+
+  @override
+  String get purchaseSuccessPack => '3 créditos de padrão foram adicionados.';
 }
