@@ -9,6 +9,9 @@ import '../config/app_brand.dart';
 class ReviewService {
   ReviewService._();
 
+  static Future<void> openStoreListing() =>
+      InAppReview.instance.openStoreListing(appStoreId: AppBrand.appStoreId);
+
   static const String _prefKey = 'review_prompt_requested_v1';
 
   static bool shouldPrompt({
@@ -17,7 +20,8 @@ class ReviewService {
     required int totalStitchesMarked,
   }) {
     if (alreadyRequested) return false;
-    return completedExport || totalStitchesMarked >= AppBrand.reviewStitchThreshold;
+    return completedExport ||
+        totalStitchesMarked >= AppBrand.reviewStitchThreshold;
   }
 
   static Future<void> maybePrompt({

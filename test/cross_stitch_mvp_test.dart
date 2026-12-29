@@ -31,6 +31,10 @@ void main() {
   test('0. Locked AidaLens Brand & Bundle ID', () {
     expect(AppBrand.displayName, 'AidaLens');
     expect(AppBrand.bundleId, 'com.aidalens.app');
+    expect(AppBrand.appStoreId, '6853718820');
+    expect(AppBrand.skuLifetimePro, 'lifetime_pro');
+    expect(AppBrand.skuPack3Patterns, 'pack_3_patterns');
+    expect(AppBrand.allProductIds, {'lifetime_pro', 'pack_3_patterns'});
     expect(AppBrand.sewLensUrl, 'https://apps.apple.com/app/id6830324321');
   });
 

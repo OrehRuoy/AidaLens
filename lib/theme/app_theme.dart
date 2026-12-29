@@ -34,9 +34,8 @@ class AppTheme {
   static bool isTablet(BuildContext context) =>
       MediaQuery.sizeOf(context).width >= 680;
 
-  static TextStyle tabular(TextStyle base) => base.copyWith(
-        fontFeatures: const [FontFeature.tabularFigures()],
-      );
+  static TextStyle tabular(TextStyle base) =>
+      base.copyWith(fontFeatures: const [FontFeature.tabularFigures()]);
 
   static ThemeData light() {
     const scheme = ColorScheme.light(
@@ -114,11 +113,13 @@ class AppTheme {
         scrolledUnderElevation: 0.5,
         surfaceTintColor: Colors.transparent,
         centerTitle: false,
-        titleTextStyle: TextStyle(
-          fontSize: 19,
-          fontWeight: FontWeight.w700,
-          letterSpacing: -0.2,
-          color: ink,
+        titleTextStyle: base.textTheme.titleLarge!.merge(
+          TextStyle(
+            fontSize: 19,
+            fontWeight: FontWeight.w700,
+            letterSpacing: -0.2,
+            color: ink,
+          ),
         ),
       ),
       cardTheme: CardThemeData(
@@ -137,10 +138,12 @@ class AppTheme {
           shape: RoundedRectangleBorder(
             borderRadius: BorderRadius.circular(14),
           ),
-          textStyle: const TextStyle(
-            fontSize: 15,
-            fontWeight: FontWeight.w600,
-            letterSpacing: 0.1,
+          textStyle: base.textTheme.labelLarge!.merge(
+            TextStyle(
+              fontSize: 15,
+              fontWeight: FontWeight.w600,
+              letterSpacing: 0.1,
+            ),
           ),
         ),
       ),
@@ -152,9 +155,8 @@ class AppTheme {
           shape: RoundedRectangleBorder(
             borderRadius: BorderRadius.circular(14),
           ),
-          textStyle: const TextStyle(
-            fontSize: 14.5,
-            fontWeight: FontWeight.w600,
+          textStyle: base.textTheme.labelLarge!.merge(
+            TextStyle(fontSize: 14.5, fontWeight: FontWeight.w600),
           ),
         ),
       ),
@@ -174,45 +176,43 @@ class AppTheme {
       ),
       dividerTheme: DividerThemeData(color: border, thickness: 1, space: 1),
       textTheme: base.textTheme.copyWith(
-        headlineMedium: TextStyle(
-          fontSize: 26,
-          fontWeight: FontWeight.w700,
-          letterSpacing: -0.5,
-          height: 1.18,
-          color: ink,
+        headlineMedium: base.textTheme.headlineMedium!.merge(
+          TextStyle(
+            fontSize: 26,
+            fontWeight: FontWeight.w700,
+            letterSpacing: -0.5,
+            height: 1.18,
+            color: ink,
+          ),
         ),
-        headlineSmall: TextStyle(
-          fontSize: 21,
-          fontWeight: FontWeight.w700,
-          letterSpacing: -0.3,
-          height: 1.22,
-          color: ink,
+        headlineSmall: base.textTheme.headlineSmall!.merge(
+          TextStyle(
+            fontSize: 21,
+            fontWeight: FontWeight.w700,
+            letterSpacing: -0.3,
+            height: 1.22,
+            color: ink,
+          ),
         ),
-        titleLarge: TextStyle(
-          fontSize: 17.5,
-          fontWeight: FontWeight.w700,
-          letterSpacing: -0.15,
-          color: ink,
+        titleLarge: base.textTheme.titleLarge!.merge(
+          TextStyle(
+            fontSize: 17.5,
+            fontWeight: FontWeight.w700,
+            letterSpacing: -0.15,
+            color: ink,
+          ),
         ),
-        titleMedium: TextStyle(
-          fontSize: 15.5,
-          fontWeight: FontWeight.w600,
-          color: ink,
+        titleMedium: base.textTheme.titleMedium!.merge(
+          TextStyle(fontSize: 15.5, fontWeight: FontWeight.w600, color: ink),
         ),
-        bodyLarge: TextStyle(
-          fontSize: 15,
-          height: 1.4,
-          color: ink,
+        bodyLarge: base.textTheme.bodyLarge!.merge(
+          TextStyle(fontSize: 15, height: 1.4, color: ink),
         ),
-        bodyMedium: TextStyle(
-          fontSize: 13.5,
-          height: 1.4,
-          color: muted,
+        bodyMedium: base.textTheme.bodyMedium!.merge(
+          TextStyle(fontSize: 13.5, height: 1.4, color: muted),
         ),
-        labelLarge: TextStyle(
-          fontSize: 13.5,
-          fontWeight: FontWeight.w600,
-          color: ink,
+        labelLarge: base.textTheme.labelLarge!.merge(
+          TextStyle(fontSize: 13.5, fontWeight: FontWeight.w600, color: ink),
         ),
       ),
     );

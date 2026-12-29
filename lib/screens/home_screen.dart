@@ -530,7 +530,7 @@ class _SamplePhotoCard extends StatelessWidget {
                     child: Text(
                       label,
                       style: text.titleMedium,
-                      maxLines: 1,
+                      maxLines: 2,
                       overflow: TextOverflow.ellipsis,
                     ),
                   ),
@@ -632,7 +632,9 @@ class _SavedPatternCard extends StatelessWidget {
                     children: [
                       for (final e in pattern.palette.take(12))
                         Expanded(
-                          child: ColoredBox(color: Color(e.thread.argb)),
+                          child: SizedBox.expand(
+                            child: ColoredBox(color: Color(e.thread.argb)),
+                          ),
                         ),
                     ],
                   ),
