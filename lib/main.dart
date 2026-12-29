@@ -5,12 +5,15 @@ import 'config/app_brand.dart';
 import 'l10n/app_localizations.dart';
 import 'screens/home_screen.dart';
 import 'services/analytics_service.dart';
+import 'services/review_prompt_service.dart';
 import 'state/app_controller.dart';
 import 'theme/app_theme.dart';
 
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
   await AnalyticsService.init();
+  // Count this launch once; review prompts never fire on session 1.
+  await ReviewPromptService.instance.recordSessionStart();
   final controller = AppController();
   await controller.init();
   runApp(CrossStitchApp(controller: controller));

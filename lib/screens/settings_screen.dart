@@ -165,6 +165,17 @@ class _SettingsScreenState extends State<SettingsScreen> {
                           ),
                           const Divider(height: 1),
                           ListTile(
+                            key: const Key('settings-rate-app'),
+                            leading: Icon(Icons.star_outline_rounded, color: scheme.primary),
+                            title: Text(l10n.rateApp, style: text.titleMedium),
+                            trailing: const Icon(Icons.open_in_new_rounded, size: 20),
+                            onTap: () => openExternalLink(
+                              context,
+                              AppBrand.writeReviewUrl,
+                            ),
+                          ),
+                          const Divider(height: 1),
+                          ListTile(
                             key: const Key('settings-support'),
                             leading: Icon(Icons.help_outline_rounded, color: scheme.primary),
                             title: Text(l10n.supportLabel, style: text.titleMedium),

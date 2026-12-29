@@ -678,6 +678,12 @@ abstract class AppLocalizations {
   /// **'Support'**
   String get supportLabel;
 
+  /// No description provided for @rateApp.
+  ///
+  /// In en, this message translates to:
+  /// **'Rate AidaLens'**
+  String get rateApp;
+
   /// No description provided for @linkOpenFailed.
   ///
   /// In en, this message translates to:

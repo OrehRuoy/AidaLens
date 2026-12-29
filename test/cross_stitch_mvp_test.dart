@@ -12,7 +12,7 @@ import 'package:aidalens/engine/palette_repository.dart';
 import 'package:aidalens/models/pattern_models.dart';
 import 'package:aidalens/pdf/pattern_pdf_exporter.dart';
 import 'package:aidalens/services/iap_service.dart';
-import 'package:aidalens/services/review_service.dart';
+import 'package:aidalens/services/review_prompt_service.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:image/image.dart' as img;
 
@@ -328,26 +328,29 @@ void main() {
       expect(pat.completedForColor(1), 1);
 
       expect(
-        ReviewService.shouldPrompt(
-          alreadyRequested: false,
-          completedExport: false,
-          totalStitchesMarked: 49,
+        ReviewPromptService.shouldPrompt(
+          sessionCount: 2,
+          completedExports: 0,
+          trackedStitches: 19,
+          alreadyPrompted: false,
         ),
         isFalse,
       );
       expect(
-        ReviewService.shouldPrompt(
-          alreadyRequested: false,
-          completedExport: false,
-          totalStitchesMarked: 50,
+        ReviewPromptService.shouldPrompt(
+          sessionCount: 2,
+          completedExports: 0,
+          trackedStitches: 20,
+          alreadyPrompted: false,
         ),
         isTrue,
       );
       expect(
-        ReviewService.shouldPrompt(
-          alreadyRequested: true,
-          completedExport: true,
-          totalStitchesMarked: 100,
+        ReviewPromptService.shouldPrompt(
+          sessionCount: 2,
+          completedExports: 2,
+          trackedStitches: 100,
+          alreadyPrompted: true,
         ),
         isFalse,
       );

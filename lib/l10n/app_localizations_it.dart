@@ -331,6 +331,9 @@ class AppLocalizationsIt extends AppLocalizations {
   String get supportLabel => 'Supporto';
 
   @override
+  String get rateApp => 'Valuta AidaLens';
+
+  @override
   String get linkOpenFailed => 'Impossibile aprire il link. Riprova.';
 
   @override

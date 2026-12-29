@@ -95,6 +95,7 @@
   "helpSection": "Help & Legal",
   "privacyPolicy": "Privacy Policy",
   "supportLabel": "Support",
+  "rateApp": "Rate AidaLens",
   "linkOpenFailed": "Couldn't open that link. Please try again.",
   "restoreSuccess": "Purchases restored.",
   "restoreNothing": "No previous purchases found to restore.",

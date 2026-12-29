@@ -8,7 +8,7 @@ import '../l10n/app_localizations.dart';
 import '../models/pattern_models.dart';
 import '../pdf/pattern_pdf_exporter.dart';
 import '../services/analytics_service.dart';
-import '../services/review_service.dart';
+import '../services/review_prompt_service.dart';
 import '../state/app_controller.dart';
 import '../theme/app_theme.dart';
 import '../widgets/paywall_sheet.dart';
@@ -74,7 +74,7 @@ class _PatternHubScreenState extends State<PatternHubScreen> {
         bytes: result.bytes,
         filename: '${pat.title.replaceAll(RegExp(r'[^a-zA-Z0-9_-]+'), '_')}.pdf',
       );
-      await ReviewService.maybePrompt(completedExport: true);
+      await ReviewPromptService.instance.recordCompletedExport();
       if (mounted) {
         ScaffoldMessenger.of(context).showSnackBar(
           SnackBar(content: Text(l10n.exportReady)),

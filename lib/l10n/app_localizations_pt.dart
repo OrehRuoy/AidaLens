@@ -331,6 +331,9 @@ class AppLocalizationsPt extends AppLocalizations {
   String get supportLabel => 'Suporte';
 
   @override
+  String get rateApp => 'Avaliar o AidaLens';
+
+  @override
   String get linkOpenFailed =>
       'Não foi possível abrir essa ligação. Tente novamente.';
 
@@ -684,6 +687,9 @@ class AppLocalizationsPtBr extends AppLocalizationsPt {
 
   @override
   String get supportLabel => 'Suporte';
+
+  @override
+  String get rateApp => 'Avaliar o AidaLens';
 
   @override
   String get linkOpenFailed =>

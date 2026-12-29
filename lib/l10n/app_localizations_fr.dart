@@ -332,6 +332,9 @@ class AppLocalizationsFr extends AppLocalizations {
   String get supportLabel => 'Assistance';
 
   @override
+  String get rateApp => 'Noter AidaLens';
+
+  @override
   String get linkOpenFailed =>
       'Impossible d’ouvrir ce lien. Veuillez réessayer.';
 

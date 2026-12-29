@@ -5,7 +5,7 @@ import 'package:flutter/material.dart';
 import '../l10n/app_localizations.dart';
 import '../models/pattern_models.dart';
 import '../services/analytics_service.dart';
-import '../services/review_service.dart';
+import '../services/review_prompt_service.dart';
 import '../state/app_controller.dart';
 import '../theme/app_theme.dart';
 import '../widgets/stitch_grid_painter.dart';
@@ -122,7 +122,8 @@ class _TrackerScreenState extends State<TrackerScreen> {
       await widget.controller.persistProgress();
       final totalDone = widget.pattern.completedCount;
       await AnalyticsService.logStitchMarked(totalCompleted: totalDone);
-      await ReviewService.maybePrompt(totalStitchesMarked: totalDone);
+      final newlyMarked = stroke.where((ch) => !ch.wasCompleted).length;
+      await ReviewPromptService.instance.recordStitchesMarked(newlyMarked);
     }
   }
 

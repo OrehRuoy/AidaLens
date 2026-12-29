@@ -315,6 +315,9 @@ class AppLocalizationsKo extends AppLocalizations {
   String get supportLabel => '지원';
 
   @override
+  String get rateApp => 'AidaLens 평가하기';
+
+  @override
   String get linkOpenFailed => '링크를 열 수 없습니다. 다시 시도해 주세요.';
 
   @override

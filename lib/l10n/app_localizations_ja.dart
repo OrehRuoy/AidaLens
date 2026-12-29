@@ -314,6 +314,9 @@ class AppLocalizationsJa extends AppLocalizations {
   String get supportLabel => 'サポート';
 
   @override
+  String get rateApp => 'AidaLensを評価';
+
+  @override
   String get linkOpenFailed => 'リンクを開けませんでした。もう一度お試しください。';
 
   @override

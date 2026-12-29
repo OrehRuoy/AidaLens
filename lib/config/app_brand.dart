@@ -29,8 +29,9 @@ class AppBrand {
   static const int maxFreeSmallGrid = 60;
   static const int freeTrackingSlots = 1;
 
-  /// Review prompt threshold: after first completed export OR >= 50 stitches marked.
-  static const int reviewStitchThreshold = 50;
+  /// Opens the App Store write-a-review page (Settings "Rate AidaLens").
+  static const String writeReviewUrl =
+      'https://apps.apple.com/app/id$appStoreId?action=write-review';
 
   /// Bundled offline assets.
   static const String dmcPaletteAsset = 'assets/palettes/dmc.json';
