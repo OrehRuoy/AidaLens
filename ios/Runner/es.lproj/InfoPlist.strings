@@ -1,0 +1,6 @@
+/* Localized versions of Info.plist keys */
+
+CFBundleDisplayName = "AidaLens";
+CFBundleName = "AidaLens";
+NSCameraUsageDescription = "AidaLens usa la cámara para tomar fotos y convertirlas en diseños de punto de cruz.";
+NSPhotoLibraryUsageDescription = "AidaLens usa la foto que eliges para crear un diseño de punto de cruz.";

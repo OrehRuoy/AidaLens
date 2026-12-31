@@ -1,0 +1,6 @@
+/* Localized versions of Info.plist keys */
+
+CFBundleDisplayName = "AidaLens";
+CFBundleName = "AidaLens";
+NSCameraUsageDescription = "AidaLens usa la fotocamera per scattare foto e trasformarle in schemi a punto croce.";
+NSPhotoLibraryUsageDescription = "AidaLens usa la foto che scegli per creare uno schema a punto croce.";

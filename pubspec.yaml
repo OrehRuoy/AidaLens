@@ -1,7 +1,7 @@
 name: aidalens
 description: AidaLens — Offline photo-to-cross-stitch pattern maker, symbol PDF exporter, and tap-to-mark stitch tracker.
 publish_to: 'none'
-version: 1.0.0+1
+version: 1.0.1+4
 
 environment:
   sdk: ^3.11.0

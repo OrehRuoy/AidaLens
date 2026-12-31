@@ -1,0 +1,6 @@
+/* Localized versions of Info.plist keys */
+
+CFBundleDisplayName = "AidaLens";
+CFBundleName = "AidaLens";
+NSCameraUsageDescription = "AidaLens verwendet die Kamera, um Fotos aufzunehmen und daraus Kreuzstichmuster zu erstellen.";
+NSPhotoLibraryUsageDescription = "AidaLens verwendet das ausgewählte Foto, um ein Kreuzstichmuster zu erstellen.";

@@ -229,6 +229,31 @@ jobs:
           echo "ipa_path=$IPA_PATH" >> "$GITHUB_OUTPUT"
           echo "Signed AidaLens $MARKETING_VERSION ($BUILD_NUMBER) built successfully." >> "$GITHUB_STEP_SUMMARY"
 
+      - name: Verify IPA store languages and size
+        env:
+          IPA_PATH: ${{ steps.build.outputs.ipa_path }}
+        run: |
+          set -euo pipefail
+          WORK="$(mktemp -d)"
+          unzip -q "$IPA_PATH" -d "$WORK"
+          APP="$(find "$WORK/Payload" -maxdepth 1 -name '*.app' | head -n 1)"
+          if [ -z "$APP" ] || [ ! -d "$APP" ]; then
+            echo "::error::No .app found inside the IPA"
+            exit 1
+          fi
+          echo "CFBundleShortVersionString: $(/usr/libexec/PlistBuddy -c 'Print :CFBundleShortVersionString' "$APP/Info.plist")"
+          echo "CFBundleVersion: $(/usr/libexec/PlistBuddy -c 'Print :CFBundleVersion' "$APP/Info.plist")"
+          echo "CFBundleLocalizations:"
+          /usr/libexec/PlistBuddy -c 'Print :CFBundleLocalizations' "$APP/Info.plist"
+          echo "lproj folders:"
+          find "$APP" -maxdepth 1 -type d -name '*.lproj' -exec basename {} \; | sort
+          BYTES="$(stat -f%z "$IPA_PATH")"
+          MB="$(python3 -c 'import sys; print("{:.2f}".format(int(sys.argv[1]) / 1000000))' "$BYTES")"
+          MIB="$(python3 -c 'import sys; print("{:.2f}".format(int(sys.argv[1]) / 1048576))' "$BYTES")"
+          echo "IPA size: $BYTES bytes ($MB MB, $MIB MiB)"
+          python3 -c 'import plistlib,sys; from pathlib import Path; app=Path(sys.argv[1]); required=["en","de","fr","es","pt-BR","it","ko","ja"]; info=plistlib.loads((app/"Info.plist").read_bytes()); locs=info.get("CFBundleLocalizations") or []; lprojs=sorted(q.name[:-6] for q in app.iterdir() if q.is_dir() and q.name.endswith(".lproj")); missing_locs=[x for x in required if x not in locs]; missing_lproj=[x for x in required if x not in lprojs]; print("CFBundleLocalizations list:", ", ".join(locs)); print("lproj list:", ", ".join(lprojs)); print("::error::CFBundleLocalizations missing:", ", ".join(missing_locs)) if missing_locs else None; print("::error::lproj folders missing:", ", ".join(missing_lproj)) if missing_lproj else None; sys.exit(1) if (missing_locs or missing_lproj) else print("All 8 store languages are present in CFBundleLocalizations and as .lproj folders.")' "$APP"
+          rm -rf "$WORK"
+
       - name: Upload to TestFlight via App Store Connect API
         if: ${{ inputs.upload_to_testflight == true }}
         env:

@@ -1,0 +1,6 @@
+/* Localized versions of Info.plist keys */
+
+CFBundleDisplayName = "AidaLens";
+CFBundleName = "AidaLens";
+NSCameraUsageDescription = "AidaLens는 카메라로 사진을 촬영해 십자수 도안으로 만듭니다.";
+NSPhotoLibraryUsageDescription = "AidaLens는 선택한 사진으로 십자수 도안을 만듭니다.";

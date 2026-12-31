@@ -1,0 +1,6 @@
+/* Localized versions of Info.plist keys */
+
+CFBundleDisplayName = "AidaLens";
+CFBundleName = "AidaLens";
+NSCameraUsageDescription = "AidaLens uses the camera to take photos and turn them into cross stitch patterns.";
+NSPhotoLibraryUsageDescription = "AidaLens uses the photo you choose to create a cross stitch pattern.";

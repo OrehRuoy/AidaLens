@@ -1,0 +1,6 @@
+/* Localized versions of Info.plist keys */
+
+CFBundleDisplayName = "AidaLens";
+CFBundleName = "AidaLens";
+NSCameraUsageDescription = "AidaLensはカメラで写真を撮影し、クロスステッチの図案に変換します。";
+NSPhotoLibraryUsageDescription = "AidaLensは選んだ写真からクロスステッチの図案を作成します。";
